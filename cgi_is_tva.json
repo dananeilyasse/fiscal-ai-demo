@@ -1,0 +1,2090 @@
+[
+
+    {
+        "id": "Article 1",
+        "content": "Article premier.- Définition. L'impôt sur les sociétés s’applique sur l'ensemble des produits, bénéfices et revenus prévus aux articles 4 et 8 ci-dessous, des sociétés et autres personnes morales visées à l’article 2 ci-après.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "définition",
+            "champ d'application",
+            "généralités"
+        ]
+    },
+    {
+        "id": "Article 2",
+        "content": "Article 2.- Personnes imposables.\n\nI.- Sont obligatoirement passibles de l’impôt sur les sociétés :\n1°- les sociétés quels que soient leur forme et leur objet à l’exclusion de celles visées à l’article 3 ci-après ;\n2°- les établissements publics et les autres personnes morales qui se livrent à une exploitation ou à des opérations à caractère lucratif ;\n3°- les associations et les organismes légalement assimilés ;\n4°- les Fonds créés par voie législative ou par convention ne jouissant pas de la personnalité morale et dont la gestion est confiée à des organismes de droit public ou privé. L’imposition est établie au nom de leur organisme gestionnaire (comptabilité séparée requise) ;\n5°- les établissements des sociétés non résidentes ou des groupements desdites sociétés ;\n6°- les sociétés en participation (SEP) comprenant au moins une personne morale ainsi que celles comprenant plus de cinq (5) associés personnes physiques. L’imposition est établie au nom de la société en participation concernée ;\n7°- les groupements d’intérêt économique (GIE). L’imposition est établie au nom des membres à concurrence de leur quote-part.\n\nII.- Sont passibles de l’impôt sur les sociétés, sur option irrévocable :\n- les sociétés en participation comprenant moins de six (6) associés ;\n- les sociétés en nom collectif (SNC) et les sociétés en commandite simple (SCS) constituées au Maroc et ne comprenant que des personnes physiques.\n\nModalités de l'option :\n- Sociétés nouvelles : sur la déclaration d'existence (art 148).\n- Sociétés existantes : demande écrite dans les 4 mois suivant la clôture de l'exercice.\n\nIII.- Définition terminologique : Les entités citées ci-dessus sont appelées 'sociétés' dans le présent code.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "personnes imposables",
+            "assujettissement obligatoire",
+            "option IS",
+            "option irrévocable",
+            "SNC",
+            "SCS",
+            "SEP",
+            "GIE",
+            "associations",
+            "fonds",
+            "établissements stables"
+        ]
+    },
+
+    {
+        "id": "Article 3",
+        "content": "Article 3.- Personnes exclues du champ d’application.\nSont exclus du champ d’application de l’impôt sur les sociétés :\n1°- les sociétés en participation (SEP) comprenant moins de six (6) associés, les sociétés en nom collectif (SNC) et les sociétés en commandite simple (SCS) constituées au Maroc et ne comprenant que des personnes physiques, sous réserve de l’option pour l'IS prévue à l’article 2-II ci-dessus ;\n2°- les sociétés de fait ne comprenant que des personnes physiques ;\n3°- les sociétés à objet immobilier, quelle que soit leur forme, dont le capital est divisé en parts sociales ou actions nominatives (dites «sociétés immobilières transparentes») :\n   a) lorsque leur actif est constitué soit d'une unité de logement occupée en totalité ou en majeure partie par les membres de la société ou certains d'entre eux, soit d'un terrain destiné à cette fin ;\n   b) lorsqu'elles ont pour seul objet l'acquisition ou la construction, en leur nom, d'immeubles collectifs ou d'ensembles immobiliers, en vue d'accorder statutairement à chacun de leurs membres, nommément désigné, la libre disposition de la fraction d'immeuble ou d'ensemble immobilier correspondant à ses droits sociaux. Chaque fraction est constituée d'une ou plusieurs unités à usage professionnel ou d'habitation susceptibles d'une utilisation distincte.\n4°- (abrogé)",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "exclusion",
+            "hors champ",
+            "sociétés de personnes",
+            "société immobilière transparente",
+            "transparence fiscale",
+            "SNC",
+            "SCS",
+            "SEP"
+        ]
+    },
+    {
+        "id": "Article 4",
+        "content": "Article 4.- Produits soumis à l’impôt retenu à la source.\nSont soumis à la retenue à la source (RAS) au titre de l’impôt sur les sociétés ou de l’impôt sur le revenu :\n\nI.- Les produits des actions, parts sociales et revenus assimilés (Dividendes) visés à l’article 13 ci-dessous. \nCHAMP D'APPLICATION : Versés à des personnes physiques ou morales, qu’elles aient ou non leur siège ou leur domicile fiscal au Maroc (Résidents et Non-résidents).\n\nII.- Les produits de placements à revenu fixe (Intérêts) et les revenus des certificats de Sukuk visés aux articles 14 et 14 bis.\nCHAMP D'APPLICATION : Versés à des personnes physiques ou morales ayant leur siège ou domicile au Maroc (Résidents), y compris celles qui sont exonérées ou exclues du champ de l'IS.\n\nIII.- Les produits bruts visés à l’article 15 (Redevances, prestations de services, etc.).\nCHAMP D'APPLICATION : Versés à des personnes physiques ou morales non résidentes.\n\nIV.- Les rémunérations allouées à des tiers (Honoraires, commissions, courtages...) visées à l’article 15 bis.\nCHAMP D'APPLICATION : Versés à des personnes morales ou physiques (régime réel ou simplifié) ayant leur siège ou domicile au Maroc.\n\nDÉFINITION DU FAIT GÉNÉRATEUR : L’inscription en compte (visée aux I, II, III et IV) comprend l’inscription en comptes courants d’associés, comptes courants bancaires ou tout compte convenu par écrit.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "retenue à la source",
+            "RAS",
+            "dividendes",
+            "intérêts",
+            "sukuk",
+            "non-résidents",
+            "honoraires",
+            "commissions",
+            "fait générateur"
+        ]
+    },
+    {
+        "id": "Article 5",
+        "content": "Article 5.- Territorialité (Principe de la source marocaine).\n\nI.- PRINCIPE GÉNÉRAL : Les sociétés, qu'elles aient ou non un siège au Maroc, sont imposables sur l'ensemble des produits, bénéfices et revenus :\n- Se rapportant aux biens qu'elles possèdent au Maroc ;\n- Se rapportant à l’activité qu'elles exercent au Maroc ;\n- Se rapportant aux opérations lucratives qu'elles réalisent au Maroc (même à titre occasionnel) ;\n- Dont le droit d’imposition est attribué au Maroc par les conventions internationales de non-double imposition.\n\nII.- CAS SPÉCIFIQUE DES SOCIÉTÉS NON RÉSIDENTES :\nElles sont imposables sur les produits bruts (prévus à l'article 15) pour les travaux et services rendus au Maroc (pour le compte de leur propre succursale ou de tiers).\n\nEXCEPTION (Imposition au résultat net) :\nSi les travaux ou services sont exécutés par la succursale marocaine elle-même, sans intervention du siège étranger, alors les revenus ne sont pas soumis à la retenue à la source sur produits bruts. Ils sont intégrés dans le résultat fiscal de la succursale et imposés selon le droit commun (comme une société marocaine).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "territorialité",
+            "source marocaine",
+            "lieu d'imposition",
+            "succursale",
+            "établissement stable",
+            "convention fiscale",
+            "activités au maroc",
+            "siège étranger"
+        ]
+    },
+    {
+        "id": "Article 6 - I (Exonérations Permanentes)",
+        "content": "Article 6 (I).- Exonérations permanentes de l'impôt sur les sociétés (IS).\n\nSont TOTALEMENT et PERMANEMMENT exonérés :\n\n1. ASSOCIATIONS & NON-LUCRATIF :\n- Les associations et organismes assimilés pour leurs opérations conformes à leur objet statutaire (non lucratif).\n- EXCEPTION : Sont imposables les établissements de vente/service des associations et les associations d'habitation ne respectant pas les conditions.\n\n2. ORGANISMES SPÉCIFIQUES & FONDATIONS :\n- Ligue lutte maladies cardio-vasculaires, Fondation Hassan II (Cancer), Fondation Cheikh Zaïd, Fondation Mohammed V pour la solidarité, Fondation Mohammed VI (Education/Environnement/Santé), Fondation Lalla Salma, Université Al Akhawayne, etc.\n- Coopératives (sous conditions Art 7).\n\n3. ORGANISMES FINANCIERS & INTERNATIONAUX :\n- Banque Islamique de Développement (BID), Banque Africaine de Développement (BAD), SFI, Agence Bayt Mal Al Quods.\n- Organismes de placement (OPCVM, FPCT, OPCC, OPCI) pour les bénéfices réalisés dans leur objet légal.\n\n4. AGRICULTURE (Seuil de 5M DHS) :\n- Les exploitations agricoles réalisant un chiffre d’affaires annuel < 5.000.000 DH (au titre des revenus agricoles).\n- Condition : Si le CA passe en dessous de 5M DH, l'exonération ne revient qu'après 3 exercices consécutifs en dessous du seuil.\n\n5. PLUS-VALUES BOURSE (Non-résidents) :\n- Les sociétés non résidentes sur les plus-values de cession de valeurs mobilières cotées (sauf sociétés à prépondérance immobilière).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "exonération permanente",
+            "associations",
+            "coopératives",
+            "agriculture",
+            "seuil 5 millions",
+            "fondations",
+            "OPCVM",
+            "OPCI",
+            "non-résidents",
+            "plus-values bourse"
+        ]
+    },
+    {
+        "id": "Article 6 - I-C (Exonérations RAS)",
+        "content": "Article 6 (I-C).- Exonérations permanentes de l'impôt retenu à la source (RAS).\n\n1. SUR LES DIVIDENDES (Produits des actions) :\n- Dividendes versés entre sociétés marocaines soumises à l'IS (Régime Mère-Fille) : Exonération totale (Abattement 100%) si l'attestation de propriété et l'ID fiscal sont fournis.\n- Dividendes versés par les sociétés en Zone d'Accélération Industrielle (ZAI) aux non-résidents.\n- Dividendes versés par les sociétés 'Casablanca Finance City' (CFC) aux non-résidents.\n- Dividendes perçus par les OPCVM, OPCC et OPCI.\n\nCAS SPÉCIAL OPCI : Abattement de 40% (pas 100%) si les produits proviennent de location d'immeubles et que le capital est ouvert au public.\n\n2. SUR LES INTÉRÊTS (Produits de placements à revenu fixe) :\n- Intérêts versés aux banques (établissements de crédit), aux OPCVM, FPCT, OPCC et OPCI.\n- Intérêts de prêts en devises sur 10 ans accordés par des non-résidents.\n- Intérêts des prêts de la BEI (Banque Européenne d'Investissement).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "retenue à la source",
+            "RAS",
+            "dividendes",
+            "intérêts",
+            "mère-fille",
+            "groupe de sociétés",
+            "CFC",
+            "zones franches",
+            "ZAI",
+            "OPCVM"
+        ]
+    },
+    {
+        "id": "Article 6 - II (Exonérations Temporaires)",
+        "content": "Article 6 (II).- Exonérations temporaires (Incitation à l'investissement).\n\nBénéficient de l'exonération TOTALE de l'IS pendant les 5 PREMIERS EXERCICES (à compter du début d'exploitation) :\n\n1. ZONES D'ACCÉLÉRATION INDUSTRIELLE (ZAI / ex-Zones Franches) :\n- Exonération totale 5 ans.\n- Exclusion : Entreprises de BTP, banques et assurances installées dans la zone.\n\n2. CASABLANCA FINANCE CITY (CFC) - Sociétés de services :\n- Exonération totale 5 ans à compter de l'octroi du statut.\n- LIMITE : L'exonération s'arrête 60 mois après la constitution de la société (Attention au décalage création/statut).\n\n3. EXPORTATEURS & INDUSTRIE :\n- Sociétés industrielles (activités fixées par voie réglementaire).\n- Activités d'externalisation de services (Offshoring).\n\n4. HÔTELS & TOURISME :\n- Entreprises hôtelières et animation touristique : Exonération 5 ans sur la part du CA réalisée en DEVISES dûment rapatriées.\n- Point de départ : Premier exercice avec opération en devises.\n\n5. SOCIÉTÉS SPORTIVES :\n- Exonération 5 ans à compter de l'exploitation.\n\nAUTRE DURÉE :\n- Hydrocarbures (Concession d'exploitation) : Exonération de 10 ANS.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "exonération temporaire",
+            "5 ans",
+            "début d'activité",
+            "CFC",
+            "casablanca finance city",
+            "zones d'accélération industrielle",
+            "zones franches",
+            "export",
+            "industrie",
+            "hôtels",
+            "tourisme",
+            "offshoring"
+        ]
+    },
+    {
+        "id": "Article 6 - III & IV (Réductions Bourse et Innovation)",
+        "content": "Article 6 (III & IV).- Réductions d'impôt spécifiques.\n\n1. INTRODUCTION EN BOURSE (IPO) :\nRéduction de l'IS pendant 3 ans après l'inscription à la cote.\n- Taux de réduction : 25% (cession d'actions existantes) OU 50% (augmentation de capital d'au moins 20%).\n- Exclusions : Banques, Assurances, Concessionnaires de service public.\n- Condition de conservation : Radiation avant 10 ans = Restitution de l'avantage fiscal + pénalités.\n\n2. JEUNES ENTREPRISES INNOVANTES (Startups) :\nRéduction d'impôt pour les sociétés qui investissent au capital de 'Jeunes Entreprises Innovantes' (JEI).\n- Montant : Réduction égale au montant de la participation.\n- Définition JEI : < 5 ans d'existence, CA < 5M DH, Charges R&D > 30% des charges déductibles.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "réduction d'impôt",
+            "bourse",
+            "IPO",
+            "introduction en bourse",
+            "startups",
+            "innovation",
+            "R&D",
+            "jeune entreprise innovante"
+        ]
+    },
+    {
+        "id": "Article 7 - I (Conditions Coopératives & Habitat)",
+        "content": "Article 7 (I).- Conditions d’exonération pour les Coopératives et Associations d’habitation.\n\n1. COOPÉRATIVES ET LEURS UNIONS :\nL'exonération de l'IS s'applique uniquement si :\n- Activité limitée à la collecte/commercialisation de matières premières des adhérents.\n- OU (pour les activités de transformation) : Si le Chiffre d'Affaires annuel < 10.000.000 DH HT. (Si CA > 10M DH = Imposable).\n\n2. COOPÉRATIVES ET ASSOCIATIONS D'HABITATION :\nConditions cumulatives pour l'exonération :\n- Les membres ne doivent pas être soumis à l'IR foncier ni à la taxe d'habitation (pas d'autre propriété).\n- (Nouveaux adhérents depuis 2018) : Ne pas avoir déjà adhéré à une autre coopérative/association d'habitation.\n- Obligation de déclarer le retrait d'un membre sous 15 jours au fisc.\n- AFFECTATION : Le membre doit utiliser le logement comme habitation principale pendant au moins 4 ANS.\n- SUPERFICIE : Maximum 300 m² couverts par unité individuelle.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "coopératives",
+            "seuil 10 millions",
+            "associations d'habitation",
+            "logement social",
+            "habitation principale",
+            "300 m2",
+            "conditions exonération"
+        ]
+    },
+    {
+        "id": "Article 7 - XI (Conditions OPCI)",
+        "content": "Article 7 (XI).- Conditions d’exonération pour les OPCI (Organismes de Placement Collectif Immobilier).\n\nL'exonération totale de l'IS pour les OPCI est subordonnée au respect de ces conditions :\n1. Évaluation des apports par un commissaire aux apports.\n2. CONSERVATION : Garder les biens apportés pendant au moins 10 ANS.\n3. OBLIGATION DE DISTRIBUTION DES BÉNÉFICES :\n- 85% minimum du résultat locatif (loyers).\n- 100% des dividendes et parts sociales perçus.\n- 100% des produits de placements à revenu fixe (intérêts).\n- 60% minimum de la plus-value sur cession de valeurs mobilières.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "OPCI",
+            "distribution dividendes",
+            "obligation de distribution",
+            "conservation 10 ans",
+            "immobilier"
+        ]
+    },
+    {
+        "id": "Article 7 - XII (Conditions Startups JEI)",
+        "content": "Article 7 (XII).- Conditions de la réduction d'impôt pour investissement dans les Jeunes Entreprises Innovantes (JEI).\n\nPour bénéficier de la réduction d'impôt (prévue à l'Art 6-IV), l'entreprise investisseuse doit respecter :\n\nPLAFONDS :\n- Investissement éligible plafonné à 500.000 DH par JEI.\n- Réduction d'impôt totale plafonnée à 30% de l'IS dû de l'exercice.\n\nCONDITIONS DE FORME :\n- Apport obligatoirement en numéraire (argent frais, pas d'apport en nature).\n- Capital entièrement libéré.\n\nCONSERVATION :\n- Les titres doivent être conservés pendant au moins 4 ANS.\n\nSANCTION :\nEn cas de non-respect (ex: cession des titres avant 4 ans), la réduction d'impôt doit être restituée (devient exigible) avec pénalités et majorations de retard.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "JEI",
+            "startups",
+            "réduction d'impôt",
+            "plafond 500000",
+            "conservation 4 ans",
+            "numéraire",
+            "innovation"
+        ]
+    },
+    {
+        "id": "Article 8",
+        "content": "Article 8.- Résultat fiscal (Détermination de la base imposable).\n\nI.- PRINCIPE GÉNÉRAL (Connexion Fisco-Comptable) :\nLe résultat fiscal de chaque exercice est déterminé d'après l'excédent des produits sur les charges (Résultat Comptable).\n- Règle de base : Respect de la législation et réglementation comptable en vigueur.\n- Ajustement : Ce résultat comptable est modifié (Rectifications extra-comptables : réintégrations et déductions) pour appliquer les règles fiscales du présent code.\n\nRÈGLE D'ÉVALUATION DES STOCKS :\n- Les stocks sont évalués au prix de revient OU au cours du jour si ce dernier est inférieur (Principe de prudence).\n- Les travaux en cours sont évalués au prix de revient.\n\nII.- SOCIÉTÉS DE PERSONNES SUR OPTION (SNC, SCS, SEP) :\nLeur résultat est déterminé selon les mêmes règles que ci-dessus (Comptabilité engagement).\n\nIII.- CAS PARTICULIERS (Reclassement fiscal) :\nA- Sociétés immobilières transparentes (devenues opaques/imposables) :\nSi elles ne respectent plus les conditions de l'article 3-3°, elles sont imposées au droit commun.\n- Redressement spécifique : Si des locaux sont occupés gratuitement (par des membres ou tiers), un produit est calculé sur la base de la 'valeur locative normale et actuelle'.\n\nB- Coopératives et associations d'habitation (non conformes) :\nSi elles ne respectent pas les conditions de l'article 7-I-B.\n- Redressement spécifique : Les locaux cédés sont évalués à la 'valeur vénale' (prix du marché) à la date de cession (sans préjudice des pénalités).\n\nV.- GROUPEMENT D'INTÉRÊT ÉCONOMIQUE (GIE) :\nLe résultat fiscal des membres d'un GIE comprend leur quote-part dans les bénéfices réalisés ou les pertes subies par le groupement (Transparence fiscale).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "résultat fiscal",
+            "base imposable",
+            "comptabilité",
+            "connexion fisco-comptable",
+            "stocks",
+            "évaluation",
+            "prix de revient",
+            "cours du jour",
+            "GIE",
+            "valeur locative",
+            "valeur vénale",
+            "coopératives"
+        ]
+    },
+    {
+        "id": "Article 9",
+        "content": "Article 9.- Produits imposables (Détermination du Résultat).\n\nI.- CLASSIFICATION DES PRODUITS :\n\nA- Produits d'exploitation :\n1. Chiffre d'affaires : Recettes et créances acquises (biens livrés, services rendus, travaux réalisés).\n2. Variation des stocks de produits.\n3. Immobilisations produites par l’entreprise pour elle-même (Livraison à soi-même).\n4. Subventions d’exploitation (Imposables immédiatement).\n5. Autres produits d’exploitation, reprises et transferts de charges.\n\nB- Produits financiers :\n1. Produits des titres (Dividendes, etc.).\n2. Gains de change :\n- Les gains de change réalisés sont imposables.\n- RÈGLE SPÉCIALE ÉCARTS DE CONVERSION PASSIF (Gains latents) : Les écarts constatés à la clôture sur des dettes/créances en devises sont IMPOSABLES au titre de l'exercice de leur constatation (même si non encaissés).\n3. Intérêts courus.\n\nC- Produits non courants :\n1. Produits de cession d’immobilisations (PCEA).\n2. Subventions d’équilibre.\n3. Reprises sur subventions d’investissement.\n4. Dégrèvements d'impôts déductibles obtenus.\n\nII.- RÉGIME FISCAL DES SUBVENTIONS D'INVESTISSEMENT :\nPrincipe : Les subventions sont imposables l'année de leur perception.\nEXCEPTION (Option d'étalement) : La société peut répartir l'imposition de la subvention d'investissement :\n- Sur la durée d'amortissement du bien financé (si le bien est amortissable).\n- Sur 10 exercices (si la subvention finance un terrain ou un bien non amortissable).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "produits imposables",
+            "chiffre d'affaires",
+            "créances acquises",
+            "écart de conversion",
+            "gain de change",
+            "subvention d'investissement",
+            "subvention d'exploitation",
+            "étalement subvention",
+            "cession d'immobilisation"
+        ]
+    },
+    {
+        "id": "Article 9 bis",
+        "content": "Article 9 bis.- Produits non imposables (Opérations neutres).\n\nNe génèrent pas de produit imposable immédiat (Neutralité fiscale) les opérations de cession temporaire suivantes :\n\n1. Opérations de pension (Repo) sur titres.\n2. Prêt de titres (Valeurs mobilières cotées, Bons du Trésor, TCN, Sukuk).\n3. Titrisation : Cessions d'actifs vers un FPCT (Fonds de Placements Collectifs en Titrisation).\n4. Vente à Réméré (Vente avec faculté de rachat), sous conditions :\n   - Acte authentique.\n   - Rachat dans un délai max de 3 ANS.\n   - Réinscription à l'actif à la valeur d'origine.\n\nCLAUSE DE SAUVEGARDE (Défaillance) :\nSi l'opération échoue (ex: pas de rachat au bout de 3 ans ou défaut de paiement), la neutralité tombe. Le produit de cession (Différence entre Valeur Réelle et Valeur Comptable) devient imposable au titre de l'exercice de la défaillance.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "produits non imposables",
+            "neutralité fiscale",
+            "pension livrée",
+            "prêt de titres",
+            "titrisation",
+            "vente à réméré",
+            "FPCT",
+            "défaillance"
+        ]
+    },
+    {
+        "id": "Article 10 - I (A à E) - Charges Générales",
+        "content": "Article 10 (I - A à E).- Charges d'exploitation déductibles (Règles générales).\n\nSont déductibles du résultat fiscal :\n\n1. ACHATS & FRAIS GÉNÉRAUX :\n- Achats de marchandises et matières consommées.\n- Charges externes engagées pour l'exploitation.\n\n2. CADEAUX PUBLICITAIRES :\n- Condition de déductibilité : La valeur unitaire maximale doit être de 100 DH.\n- Le cadeau doit porter le sigle, le nom ou la marque de la société.\n\n3. IMPÔTS ET TAXES :\n- Tous les impôts à charge de la société sont déductibles.\n- EXCEPTION MAJEURE : L'Impôt sur les Sociétés (IS) n'est jamais déductible.\n\n4. CHARGES DE PERSONNEL :\n- Salaires, charges sociales, indemnités de représentation.\n- Aide au logement et avantages en argent ou en nature accordés aux employés.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "charges déductibles",
+            "cadeaux publicitaires",
+            "100 dirhams",
+            "impôts et taxes",
+            "charges de personnel",
+            "avantages en nature"
+        ]
+    },
+    {
+        "id": "Article 10 - I-B-2 (Dons)",
+        "content": "Article 10 (I-B-2).- Déductibilité des Dons (Mécénat).\n\nSont déductibles les dons en argent ou en nature octroyés aux organismes suivants :\n\nLISTE DES BÉNÉFICIAIRES (Dons sans plafond spécifique mentionné sauf exception) :\n- Habous publics, Entraide nationale.\n- Associations d'utilité publique (but charitable, scientifique, culturel, santé, sport...).\n- Établissements publics de santé, enseignement ou recherche.\n- Université Al Akhawayne, Ligue cardio-vasculaire, Fondations Hassan II (Cancer), Cheikh Zaïd, Mohammed V (Solidarité), Mohammed VI (Sciences/Santé/Education).\n- Comité olympique et fédérations sportives.\n- Agences de développement (Nord, Sud, Oriental, Tanger-Med, ADS, ANAPEC).\n\nCAS AVEC PLAFOND (Limite de 2 pour mille du CA) :\n- Associations ayant conclu une convention de partenariat avec l’État.\n- Œuvres sociales des entreprises (publiques/privées) autorisées à percevoir des dons.\n=> Limite : 2‰ (deux pour mille) du Chiffre d'Affaires du donateur.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "dons",
+            "mécénat",
+            "associations",
+            "utilité publique",
+            "2 pour mille",
+            "fondations",
+            "charges déductibles"
+        ]
+    },
+    {
+        "id": "Article 10 - I-F-1 (Amortissements Généralités)",
+        "content": "Article 10 (I-F-1).- Dotations aux Amortissements (Règles générales).\n\n1. IMMOBILISATIONS EN NON-VALEURS (Frais préliminaires) :\n- Amortissement obligatoire à taux constant sur 5 ANS.\n- Départ : Premier exercice de constatation.\n\n2. IMMOBILISATIONS CORPORELLES ET INCORPORELLES :\n- Condition : Le bien doit être inscrit à l'actif et se déprécier par le temps/usage.\n- Base de calcul : Coût d'acquisition HT (Prix achat + Transport + Douane + Installation).\n- Devise : Contre-valeur en DH à la date de facturation.\n\n3. POINT DE DÉPART DE L'AMORTISSEMENT :\n- Principe : Premier jour du mois d'acquisition.\n- Exception (Meubles) : Possibilité de différer au premier jour du mois d'utilisation effective.\n\n4. RÈGLE DU 'LOST IS LOST' :\nSi une société n'inscrit pas l'amortissement en comptabilité pour un exercice donné, elle perd définitivement le droit de le déduire (pas de rattrapage fiscal possible).\n\n5. RÉGULARISATION ERREUR :\nSi une immo a été passée en charges par erreur (et rectifiée), l'amortissement normal reprend à partir de l'exercice suivant la régularisation.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "amortissement",
+            "non-valeurs",
+            "base d'amortissement",
+            "point de départ",
+            "coût d'acquisition",
+            "perte du droit à déduction"
+        ]
+    },
+    {
+        "id": "Article 10 - I-F-1 (Amortissement Véhicules Tourisme)",
+        "content": "Article 10 (I-F-1).- Limitation de l'amortissement des véhicules de transport de personnes (Voitures de tourisme).\n\nRÈGLE DE LIMITATION (Plafond de déductibilité) :\nPour les véhicules de transport de personnes (sauf exceptions), la base amortissable fiscalement déductible est plafonnée.\n- Plafond : 400.000 Dirhams TTC par véhicule.\n- Durée minimale : 5 ans (Taux 20% par an).\n- Conséquence : L'amortissement comptable dépassant 80.000 DH/an (400k/5) doit être réintégré.\n\nTRAITEMENT DU CRÉDIT-BAIL (LEASING) :\nLa part de la redevance correspondant à l'amortissement du prix du véhicule excédant 400.000 DH n'est PAS déductible.\n(Sauf location courte durée < 3 mois non renouvelable).\n\nEXCLUSIONS (Déduction totale permise) :\nCette limitation ne s'applique PAS aux :\n- Véhicules de transport public.\n- Transport collectif du personnel / Transport scolaire.\n- Ambulances.\n- Véhicules des agences de location de voitures.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "véhicules de tourisme",
+            "amortissement véhicule",
+            "plafond 400000",
+            "leasing",
+            "crédit-bail",
+            "transport de personnel",
+            "location de voitures"
+        ]
+    },
+    {
+        "id": "Article 10 - I-F-2 (Provisions)",
+        "content": "Article 10 (I-F-2).- Dotations aux Provisions.\n\nCONDITIONS DE DÉDUCTIBILITÉ :\n1. Objet : Faire face à une dépréciation, une charge ou une perte non encore réalisée.\n2. Probabilité : Des événements en cours doivent rendre la perte probable.\n3. Précision : La charge doit être nettement précisée quant à sa nature et son montant (pas de provision forfaitaire).\n\nCAS SPÉCIFIQUE : PROVISION POUR CRÉANCES DOUTEUSES :\n- Condition stricte : Introduction d'un recours judiciaire (action en justice) dans un délai de 12 MOIS suivant la constitution de la provision.\n- Si pas de recours dans les 12 mois = Réintégration fiscale obligatoire.\n\nSORT DES PROVISIONS :\n- Si la provision devient sans objet (le risque disparaît) ou est utilisée à d'autres fins : Elle doit être imposée (reprise).\n- Toute provision irrégulière doit être réintégrée dans le résultat de l'exercice de sa constitution (si non prescrit).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "provisions",
+            "créances douteuses",
+            "recours judiciaire",
+            "12 mois",
+            "risque probable",
+            "provision irrégulière"
+        ]
+    },
+    {
+        "id": "Article 10 - II (Charges Financières)",
+        "content": "Article 10 (II).- Charges Financières déductibles.\n\n1. INTÉRÊTS DES EMPRUNTS (Tiers/Banques) :\nDéductibles si liés à des opérations de crédit pour les besoins de l'exploitation.\n\n2. INTÉRÊTS DES COMPTES COURANTS D'ASSOCIÉS (Avances des associés) :\nDéductibles sous 3 CONDITIONS CUMULATIVES strictes :\n- Condition 1 : Le capital social doit être ENTIÈREMENT LIBÉRÉ.\n- Condition 2 (Plafond de Montant) : Le montant des avances portant intérêts ne doit pas dépasser le montant du Capital Social.\n- Condition 3 (Plafond de Taux) : Le taux ne doit pas dépasser le taux fixé annuellement par le Ministre des Finances (basé sur les bons du Trésor à 6 mois).\n\n3. BONS DE CAISSE :\nIntérêts déductibles si : fonds utilisés pour l'exploitation, intervention d'une banque payeuse, et déclaration de la liste des bénéficiaires (Identité complète).\n\n4. PERTES DE CHANGE :\n- Les dettes et créances en devises sont évaluées au cours de clôture.\n- Les écarts de conversion-actif (perte de change latente/non réalisée) sont DÉDUCTIBLES du résultat (contrairement aux gains de change latents qui sont imposables).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "charges financières",
+            "intérêts",
+            "compte courant associé",
+            "capital libéré",
+            "taux réglementaire",
+            "écart de conversion",
+            "perte de change",
+            "bons de caisse"
+        ]
+    },
+    {
+        "id": "Article 10 - III-C-1 (Amortissement Dégressif)",
+        "content": "Article 10 (III-C-1).- Option pour l'Amortissement Dégressif.\n\nPRINCIPE :\nOption irrévocable permettant d'amortir plus vite les premières années.\n\nEXCLUSIONS (Biens inéligibles) :\n- Immeubles (quelle que soit leur destination).\n- Véhicules de transport de personnes (Tourisme).\n\nMÉTHODE DE CALCUL :\n- Base : Coût d'acquisition (Année 1), puis Valeur Résiduelle (Années suivantes).\n- Taux : Taux normal linéaire x Coefficient.\n\nCOEFFICIENTS APPLICABLES :\n- 1,5 : Pour durée d'amortissement de 3 ou 4 ans.\n- 2,0 : Pour durée d'amortissement de 5 ou 6 ans.\n- 3,0 : Pour durée d'amortissement supérieure à 6 ans.\n\nCONDITION DE DÉLAI :\nL'amortissement dégressif doit être pratiqué dès la première année d'acquisition (sinon l'option est perdue).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "amortissement dégressif",
+            "coefficients amortissement",
+            "option fiscale",
+            "base d'amortissement",
+            "immeubles exclus"
+        ]
+    },
+    {
+        "id": "Article 10 - III-C-2 (Provision Investissement CFC)",
+        "content": "Article 10 (III-C-2).- Provision pour Investissement (Statut Casablanca Finance City).\n\nBÉNÉFICIAIRES :\nSociétés de services ayant le statut 'Casablanca Finance City' (CFC).\n\nMÉCANISME :\nPossibilité de constituer une provision déductible en vue d'investir dans des titres de participation.\n- Limite de la dotation : 25% du bénéfice fiscal (après report déficitaire, avant impôt).\n\nCONDITIONS D'UTILISATION :\n1. Délai d'investissement : L'investissement en titres doit être réalisé au cours de l'exercice SUIVANT la constitution de la provision.\n2. Conservation : Les titres acquis doivent être conservés au moins 4 ANS.\n\nSANCTION :\nSi la provision n'est pas utilisée dans les délais ou non conforme : Réintégration d'office à l'exercice de constitution (Redressement immédiat sans procédure contradictoire).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "CFC",
+            "casablanca finance city",
+            "provision pour investissement",
+            "titres de participation",
+            "25%",
+            "holding"
+        ]
+    },
+    {
+        "id": "Article 11 - I & IV (Amendes et Taxes non déductibles)",
+        "content": "Article 11 (I & IV).- Charges NON déductibles (Sanctions et Contributions).\n\n1. AMENDES ET PÉNALITÉS LÉGALES (Non déductibles) :\nNe sont PAS déductibles les amendes, pénalités et majorations pour infraction aux lois :\n- Fiscalité (Assiette, paiement tardif).\n- Code du travail / Législation sociale.\n- Code de la route (Circulation).\n- Contrôle des changes ou des prix.\n\nEXCEPTION (Déductible) :\nLes indemnités de retard commerciales (entre commerçants) régies par le Code de commerce sont déductibles.\n\n2. CONTRIBUTIONS ET LIBÉRALITÉS (Non déductibles) :\n- Les libéralités (dépenses sans intérêt pour l'entreprise).\n- La Contribution Sociale de Solidarité (CSS) sur les bénéfices.\n- La Contribution pour l'appui à la cohésion sociale.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "charges non déductibles",
+            "amendes",
+            "pénalités",
+            "infractions",
+            "contribution sociale de solidarité",
+            "libéralités"
+        ]
+    },
+    {
+        "id": "Article 11 - II (Paiements en Espèces)",
+        "content": "Article 11 (II).- Limitation des paiements en espèces (Charges non déductibles).\n\nPRINCIPE :\nPour être déductible, une charge doit être réglée par chèque barré non endossable, effet de commerce, virement, carte bancaire ou paiement électronique.\n\nSANCTION DU PAIEMENT EN ESPÈCES :\nSi le règlement est effectué autrement (espèces), la déductibilité est LIMITÉE à :\n- 5.000 Dirhams par jour et par fournisseur.\n- Et plafonnée à 50.000 Dirhams par mois et par fournisseur.\n\nCONSÉQUENCE SUR LES IMMOBILISATIONS :\nSi une immobilisation est acquise en espèces au-delà de ces seuils, la dotation aux amortissements relative à cette immobilisation n'est PAS déductible.\n\nCOMPENSATION :\nLe règlement par compensation est admis si validé par des documents datés et signés.\n\nEXCEPTIONS (Espèces admises) :\nTransactions concernant les animaux vivants et produits agricoles non transformés (sauf entre commerçants).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "paiement espèces",
+            "cash",
+            "seuil 5000",
+            "seuil 50000",
+            "chèque barré",
+            "virement",
+            "amortissement non déductible"
+        ]
+    },
+    {
+        "id": "Article 11 - III (Factures non régulières)",
+        "content": "Article 11 (III).- Absence de facture régulière.\n\nPRINCIPE :\nNe sont PAS déductibles les achats, travaux et prestations non justifiés par une facture régulière (ou pièce probante).\n- La facture doit comporter les mentions obligatoires prévues à l'article 145 (ICE, Identifiant fiscal, date, etc.).\n\nDROIT À L'ERREUR (Contrôle fiscal) :\nSi l'inspecteur notifie une réintégration pour facture incomplète, elle ne devient définitive que si le contribuable ne parvient pas à compléter les informations manquantes au cours de la procédure contradictoire.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "facture",
+            "article 145",
+            "ice",
+            "pièce justificative",
+            "formalisme"
+        ]
+    },
+    {
+        "id": "Article 12",
+        "content": "Article 12.- Déficit reportable (Gestion des pertes).\n\nPRINCIPE (Déficit ordinaire) :\nLe déficit d'un exercice peut être déduit du bénéfice de l'exercice suivant.\n- LIMITATION DANS LE TEMPS : Si le bénéfice est insuffisant, le déficit peut être reporté sur les exercices suivants jusqu'au 4ème EXERCICE qui suit l'exercice déficitaire.\n- Au-delà de 4 ans, le déficit ordinaire est perdu (prescrit).\n\nEXCEPTION (Amortissements Réputés Différés - ARD) :\nLa limitation de 4 ans ne s'applique PAS à la part du déficit correspondant aux amortissements régulièrement comptabilisés.\n- Cette fraction du déficit (appelée ARD) est reportable INDÉFINIMENT (sans limitation de durée) jusqu'à imputation sur un bénéfice futur.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "déficit",
+            "déficit reportable",
+            "report déficit",
+            "4 ans",
+            "amortissements réputés différés",
+            "ARD",
+            "prescription déficit"
+        ]
+    },
+    {
+        "id": "Article 13",
+        "content": "Article 13.- Produits des actions et revenus assimilés (Définition des Dividendes soumis à RAS).\n\nSont considérés comme des produits distribués soumis à la Retenue à la Source :\n\n1. DISTRIBUTIONS CLASSIQUES (Sociétés IS et sociétés sur option) :\n- Dividendes, intérêts du capital, produits de participation.\n- Réserves mises en distribution.\n- Sommes prélevées sur les bénéfices pour le rachat d'actions ou l'amortissement du capital.\n\n2. BONI DE LIQUIDATION (Fermeture de société) :\nEst imposable le boni de liquidation augmenté des réserves constituées depuis moins de 10 ans (même capitalisées) et diminué de la fraction du capital déjà amortie/taxée.\n\n3. ZONES SPÉCIALES (ZAI & CFC) :\n- Les bénéfices distribués par les sociétés en Zones d'Accélération Industrielle et Casablanca Finance City sont soumis à RAS.\n- EXCEPTION : Exonération pour la part de source étrangère versée aux non-résidents (voir Art 6).\n\n4. ORGANISMES DE PLACEMENT (OPC) :\n- Dividendes distribués par les OPCVM, OPCC et OPCI.\n\n5. CAS PARTICULIERS (Non-Résidents & Fraude) :\n- Rémunérations des membres NON-RÉSIDENTS du conseil d'administration/surveillance (Jetons de présence).\n- Bénéfices des succursales de sociétés étrangères (réputés distribués).\n\n6. DISTRIBUTIONS OCCULTES (Redressement Fiscal) :\nSont considérées comme distributions de dividendes les sommes réintégrées au résultat suite à un contrôle fiscal (dépenses non justifiées, avantages personnels, etc.). C'est la 'Double Peine' : IS sur le redressement + RAS sur la distribution occulte.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "dividendes",
+            "boni de liquidation",
+            "distributions occultes",
+            "non-résidents",
+            "conseil d'administration",
+            "OPCVM",
+            "CFC",
+            "zones franches",
+            "redressement fiscal"
+        ]
+    },
+    {
+        "id": "Article 14",
+        "content": "Article 14.- Produits de placements à revenu fixe (Définition des Intérêts).\n\nSont considérés comme produits à revenu fixe soumis à la Retenue à la Source (RAS) :\n\n1. TITRES D'EMPRUNT ET OBLIGATIONS :\n- Obligations, bons de caisse, bons du Trésor.\n- Titres de Créances Négociables (TCN).\n- Titres des organismes de placement (OPCVM, OPCC, OPCI, FPCT).\n- EXCLUSION : Les certificats de Sukuk ne sont pas visés ici (voir Art 14 bis).\n\n2. DÉPÔTS BANCAIRES :\n- Dépôts à terme (DAT), dépôts à vue, dépôts d'investissement auprès des banques.\n\n3. PRÊTS ET AVANCES (Inter-entreprises & Compte courant) :\n- Prêts consentis par des personnes physiques ou morales (hors banques) à des sociétés soumises à l'IS ou au régime réel.\n- Concerne notamment les intérêts sur les comptes courants d'associés.\n\n4. OPÉRATIONS DE MARCHÉ :\n- Opérations de pension (Repo).\n- Prêt de titres.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "intérêts",
+            "revenu fixe",
+            "obligations",
+            "bons du trésor",
+            "comptes à terme",
+            "DAT",
+            "compte courant associé",
+            "prêts",
+            "pension livrée"
+        ]
+    },
+    {
+        "id": "Article 14 bis",
+        "content": "Article 14 bis.- Revenus des certificats de Sukuk (Finance Participative).\n\nPRINCIPE D'ASSIMILATION :\nLes revenus versés aux porteurs de certificats de Sukuk sont assimilés fiscalement à des produits de placements à revenu fixe.\n\nTRAITEMENT FISCAL :\n- Ils sont soumis à la Retenue à la Source (RAS) au même taux que les intérêts classiques.\n- La base imposable correspond à la marge bénéficiaire versée par les Fonds de Placements Collectifs en Titrisation (FPCT) aux investisseurs.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "sukuk",
+            "finance participative",
+            "FPCT",
+            "marge bénéficiaire",
+            "retenue à la source",
+            "revenu fixe"
+        ]
+    },
+    {
+        "id": "Article 15",
+        "content": "Article 15.- Produits bruts perçus par les personnes non résidentes (Retenue à la Source sur Étrangers).\n\nLISTE DES PAIEMENTS IMPOSABLES (Versés à des non-résidents) :\nSont soumis à la retenue à la source (généralement 10%) les montants bruts suivants :\n\n1. PROPRIÉTÉ INTELLECTUELLE & REDEVANCES (Royalties) :\n- Droits d'auteur (littéraire, artistique, scientifique, films, TV).\n- Brevets, dessins, modèles, plans, formules secrètes.\n- Marques de fabrique ou de commerce.\n\n2. SERVICES TECHNIQUES & ÉTUDES :\n- Fourniture d'informations scientifiques/techniques.\n- Travaux d'études (effectués au Maroc OU à l'étranger).\n- Assistance technique.\n- Mise à disposition de personnel (Prêt de main d'œuvre).\n\n3. PRESTATIONS DE SERVICE & COMMISSIONS :\n- Commissions et honoraires.\n- Organisation d'activités artistiques ou sportives.\n- Clause Balai : Rémunérations de 'prestations de toute nature' utilisées au Maroc ou fournies par des non-résidents.\n\n4. LOCATIONS :\n- Droits de location d'équipements de toute nature (Leasing, location machines, etc.).\n\n5. TRANSPORTS :\n- Transport routier (personnes/marchandises) du Maroc vers l'étranger (Taxable sur la part du trajet marocain).\n\n6. INTÉRÊTS :\n- Intérêts de prêts et placements à revenu fixe (Sauf exonérations spécifiques Art 6).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "non-résidents",
+            "retenue à la source",
+            "RAS",
+            "redevances",
+            "royalties",
+            "assistance technique",
+            "commissions",
+            "location matériel",
+            "importation de services",
+            "prestations étrangères"
+        ]
+    },
+    {
+        "id": "Article 15 bis",
+        "content": "Article 15 bis.- Rémunérations allouées à des tiers (Honoraires & Commissions).\n\nCHAMP D'APPLICATION :\nSont soumis à la Retenue à la Source (RAS) les versements effectués à des tiers (résidents) pour :\n- Honoraires (Avocats, Médecins, Experts, etc.).\n- Commissions.\n- Courtages.\n- Autres rémunérations de même nature.\n\nBÉNÉFICIAIRES VISÉS :\nLa retenue s'applique lorsque le bénéficiaire est :\n- Une personne morale (Société).\n- Une personne physique dont les revenus professionnels sont déterminés selon le régime du Résultat Net Réel (RNR) ou du Résultat Net Simplifié (RNS).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "honoraires",
+            "commissions",
+            "courtages",
+            "tiers",
+            "retenue à la source",
+            "RNR",
+            "RNS",
+            "intermédiaires",
+            "professions libérales"
+        ]
+    },
+
+    {
+        "id": "Article 16",
+        "content": "Article 16.- Option pour l'Imposition Forfaitaire (Sociétés Non Résidentes).\n\nBÉNÉFICIAIRES :\nSociétés non résidentes adjudicataires de marchés de travaux, de construction ou de montage.\n\nMÉCANISME DE L'OPTION :\n- Ces sociétés peuvent opter pour une imposition forfaitaire sur le montant total du marché (au lieu du régime de droit commun résultat/charges).\n- L'option se fait lors du dépôt de la déclaration d'existence ou après la conclusion de chaque marché.\n- Le taux est fixé à l'article 19-III-A (généralement 8%).\n\nBASE IMPOSABLE (Règle anti-optimisation 'Clés en mains') :\nLa base imposable est le montant total du marché HT.\n- CAS SPÉCIFIQUE PROJETS 'CLÉS EN MAINS' : Si le marché concerne la livraison d'un ouvrage ou d'une installation prête à fonctionner, la base imposable inclut TOUT (coût des matériaux incorporés + matériel installé).\n- Cette règle s'applique même si ces matériaux sont fournis par le maître d'ouvrage (client) ou dédouanés par lui. On réintègre tout dans l'assiette de l'impôt.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "imposition forfaitaire",
+            "non-résidents",
+            "marché de travaux",
+            "construction",
+            "clés en mains",
+            "option fiscale",
+            "base imposable",
+            "turnkey"
+        ]
+    },
+
+    {
+        "id": "Article 17",
+        "content": "Article 17.- Période d’imposition (Exercice comptable & Liquidation).\n\n1. PRINCIPE DE L'ANNUALITÉ :\n- L'IS est calculé sur le bénéfice réalisé au cours de chaque exercice comptable.\n- Durée maximale d'un exercice : 12 MOIS.\n\n2. CAS DE LIQUIDATION PROLONGÉE :\nSi la liquidation d'une société dure plus d'un an :\n- L'impôt est calculé sur le résultat provisoire de chaque période de 12 mois.\n\n3. RÉGULARISATION DE FIN DE LIQUIDATION :\nAu moment de la clôture définitive de la liquidation, on compare le bénéfice final réel avec le total des bénéfices déjà imposés provisoirement :\n- Si Bénéfice Final > Somme des bénéfices provisoires : La société paie le supplément.\n- Si Bénéfice Final < Somme des bénéfices provisoires : La société a droit à une restitution (remboursement) de l'excédent payé.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "période d'imposition",
+            "exercice comptable",
+            "12 mois",
+            "liquidation",
+            "restitution",
+            "supplément d'impôt",
+            "clôture liquidation"
+        ]
+    },
+    {
+        "id": "Article 19 - I (Taux Normal IS)",
+        "content": "Article 19 (I).- Taux normal de l'Impôt sur les Sociétés (Barème IS).\n\n1. TAUX DE Droit Commun (Cible unifiée) : 20%.\nC'est le taux par défaut.\n\n2. TAUX MAJORÉ : 35%.\nApplicable aux sociétés dont le Bénéfice Net est supérieur ou égal à 100.000.000 DH (100 MDH).\n\nEXCEPTIONS AU TAUX DE 35% (Restent à 20% même si > 100 MDH) :\n- Sociétés de services 'Casablanca Finance City' (CFC).\n- Sociétés en Zones d'Accélération Industrielle (ZAI).\n- Sociétés créées après le 01/01/2023 signant une Convention d'Investissement avec l'État (Montant > 1,5 Milliard DH sur 5 ans + Conservation immobilisations 10 ans).\n\nRÈGLES ANTI-ABUS (Passage 35% -> 20%) :\n- Si le bénéfice repasse sous les 100 MDH, le taux de 20% ne s'applique que si le bénéfice reste < 100 MDH pendant 3 exercices consécutifs.\n- Si le seuil de 100 MDH est dépassé uniquement à cause de produits non courants (cessions d'actifs), le taux reste à 20%.\n\n3. TAUX SECTEUR FINANCIER : 40%.\nApplicable obligatoirement aux :\n- Établissements de crédit (Banques).\n- Organismes assimilés, CDG, Bank Al Maghrib.\n- Assurances et Réassurances (y compris Takaful).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "taux IS",
+            "20%",
+            "35%",
+            "40%",
+            "banques",
+            "assurances",
+            "seuil 100 millions",
+            "convention investissement",
+            "1.5 milliard"
+        ]
+    },
+    {
+        "id": "Article 19 - III (Impôt Forfaitaire)",
+        "content": "Article 19 (III).- Taux de l'impôt forfaitaire (Option Non-Résidents).\n\nCHAMP D'APPLICATION :\nSociétés non résidentes adjudicataires de marchés de travaux, construction ou montage ayant opté pour le forfait (selon l'Article 16).\n\nTAUX :\n8% du montant du marché Hors Taxe (HT).\n\nNATURE :\nCe paiement est libératoire de la retenue à la source. C'est un impôt final.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "impôt forfaitaire",
+            "8%",
+            "non-résidents",
+            "marchés publics",
+            "btp",
+            "libératoire"
+        ]
+    },
+    {
+        "id": "Article 19 - IV (Taux Retenue à la Source)",
+        "content": "Article 19 (IV).- Taux de l'Impôt Retenu à la Source (RAS IS).\n\n1. TAUX DE 5% (Honoraires versés par l'État) :\nApplicable aux honoraires et rémunérations versés par l'État, les collectivités et les établissements publics à des personnes morales soumises à l'IS.\n\n2. TAUX DE 10% (Non-Résidents & Dividendes) :\n- Produits bruts versés aux non-résidents (Redevances, Services, Art 15).\n- Produits des actions et parts sociales (Dividendes, Art 13).\n\n3. TAUX DE 20% (Placements Financiers) :\n- Produits de placements à revenu fixe (Intérêts, Obligations, Art 14).\n- Revenus des certificats de Sukuk (Art 14 bis).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "taux RAS",
+            "retenue à la source",
+            "5%",
+            "10%",
+            "20%",
+            "dividendes",
+            "intérêts",
+            "honoraires état",
+            "redevances"
+        ]
+    },
+    {
+        "id": "Article 19 bis",
+        "content": "Article 19 bis.- Imputation de l'impôt étranger (Crédit d'impôt & Double Imposition).\n\nPRINCIPE (Élimination de la double imposition) :\nLorsque des produits étrangers (art 4 et 8) ont déjà été taxés dans le pays d'origine :\n- L'impôt payé à l'étranger est déductible (imputable) de l'IS dû au Maroc.\n\nCONDITIONS CUMULATIVES :\n1. Existence d'une Convention Fiscale signée entre le Maroc et le pays source.\n2. Justification du paiement de l'impôt à l'étranger.\n\nLIMITE DE L'IMPUTATION (Plafond du crédit d'impôt) :\nLe montant déductible est plafonné à la fraction de l'IS marocain correspondant à ces revenus étrangers. (On ne rembourse pas la différence si l'impôt étranger est plus élevé que l'impôt marocain).\n\nCAS PARTICULIER (Tax Sparing / Crédit d'impôt fictif) :\nSi le revenu a été exonéré à l'étranger (incitation fiscale), cette exonération vaut paiement si la convention le prévoit.\n- Formalisme : Nécessite une attestation de l'administration fiscale étrangère précisant le montant théorique qui aurait été dû.",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "double imposition",
+            "convention fiscale",
+            "crédit d'impôt",
+            "imputation",
+            "impôt étranger",
+            "tax sparing",
+            "international",
+            "source étrangère"
+        ]
+    },
+    
+{
+        "id": "Article 20",
+        "content": "Article 20.- Déclaration du résultat fiscal et du chiffre d’affaires (Obligations Déclaratives).\n\nI.- RÉGIME GÉNÉRAL (Sociétés résidentes & Droit commun) :\n- QUI : Toutes les sociétés (imposables ou exonérées).\n- DÉLAI : Dans les 3 MOIS suivant la date de clôture de l'exercice comptable (Ex : avant le 31 mars pour une clôture au 31 décembre).\n- LIEU : Inspecteur des impôts du siège social.\n- DOCUMENTS À FOURNIR :\n  1. Déclaration du résultat fiscal (Liasse fiscale).\n  2. Références des paiements déjà effectués (Acomptes).\n  3. État des ventes indiquant l’identifiant commun de l'entreprise (ICE) par client (Outil de recoupement).\n\nOBLIGATIONS SPÉCIFIQUES :\n- Sociétés à Prépondérance Immobilière (SPI) non cotées : Joindre la liste nominative des détenteurs de titres.\n- GIE (Groupement d'Intérêt Économique) : Joindre l'état de répartition du résultat entre les membres (Nom, IF, Part de bénéfice).\n\nII.- CAS DES NON-RÉSIDENTS (Option Forfaitaire Art 16) :\n- DÉLAI : Avant le 1er AVRIL de chaque année.\n- OBJET : Déclaration du Chiffre d'Affaires (Montant des marchés, encaissements, devises rapatriées).\n\nIII.- CAS DES NON-RÉSIDENTS (Cession de Valeurs Mobilières) :\n- Concerne : Sociétés étrangères sans établissement au Maroc réalisant des plus-values sur titres.\n- DÉLAI : 30 jours suivant le mois de la cession.\n\nIV.- CAS DE RÉSULTAT NUL OU DÉFICITAIRE :\n- OBLIGATION : Joindre un 'État explicatif de l'origine du déficit' ou du résultat nul.\n- FORMALISME : Imprimé-modèle signé par le représentant légal (Sous peine de sanctions Art 198 bis).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "déclaration résultat",
+            "liasse fiscale",
+            "délai déclaration",
+            "3 mois",
+            "état des ventes",
+            "ICE",
+            "SPI",
+            "GIE",
+            "non-résidents",
+            "forfait",
+            "plus-values",
+            "déficit",
+            "état explicatif",
+            "1er avril"
+        ]
+    },
+    {
+        "id": "Article 20 bis",
+        "content": "Article 20 bis.- Obligations déclaratives pour les Groupes de Sociétés (Transfert d'immobilisations intra-groupe).\n\nCONTEXTE :\nCet article régit les formalités pour bénéficier du régime de neutralité fiscale (sursis d'imposition) prévu à l'article 161 bis lors de transferts d'actifs (corporels, incorporels, financiers) entre sociétés d'un même groupe.\n\n1. OBLIGATIONS DE LA SOCIÉTÉ MÈRE :\n- Option initiale : Déposer une demande d'option dans les 3 mois suivant l'ouverture de l'exercice (avec liste des membres, % détention, accords).\n- Suivi des transferts : Déposer un état détaillant les transferts et le sort des immobilisations (dans les 3 mois après clôture).\n- Changement de périmètre : Signaler toute entrée ou sortie de société du groupe.\n\n2. OBLIGATIONS DE LA SOCIÉTÉ CÉDANTE (Celle qui transfère l'actif) :\n- Doit produire un état détaillé (Valeur d'origine, Valeur de transfert, VNC, Plus-value en sursis d'imposition, Valeur des titres reçus) dans les 3 mois suivant la clôture.\n\n3. OBLIGATIONS DE LA SOCIÉTÉ BÉNÉFICIAIRE (Celle qui reçoit l'actif) :\n- Doit produire annuellement un état de suivi des amortissements et des réintégrations fiscales liées à ce transfert.\n\n4. OBLIGATIONS DES NOUVEAUX MEMBRES :\n- Toute société rejoignant le groupe doit le déclarer dans les 3 mois après clôture.\n\n5. ÉVÉNEMENTS METTANT FIN AU RÉGIME :\nEn cas de sortie du groupe, de revente de l'immobilisation à un tiers hors groupe, ou de cession des titres, l'administration doit être avisée dans les 3 mois (cela déclenche généralement l'imposition de la plus-value en sursis).",
+        "source": "CGI 2025 - IS",
+        "type": "loi",
+        "tags": [
+            "groupe de sociétés",
+            "transfert d'actifs",
+            "immobilisations",
+            "sursis d'imposition",
+            "article 161 bis",
+            "société mère",
+            "filiale",
+            "restructuration",
+            "fusion",
+            "apport",
+            "déclaration groupe"
+        ]
+    },
+    
+    {
+        "id": "Article 87 - Loi (Définition)",
+        "content": "Article 87.- Champ d'application de la TVA.\n\nLa Taxe sur la Valeur Ajoutée (TVA) est une taxe sur le chiffre d'affaires qui s'applique aux opérations :\n1. De nature industrielle, commerciale, artisanale ou relevant d'une profession libérale, accomplies au Maroc.\n2. Aux opérations d'importation.\n3. Aux opérations effectuées par les personnes autres que l'État non-entrepreneur.\n\nCARACTÉRISTIQUES :\nC'est une taxe indirecte sur la consommation. Elle ne s'applique pas au secteur agricole (sauf transformation), ni à certains actes civils.",
+        "source": "CGI 2025 & NC 717 - Art 87",
+        "type": "loi",
+        "tags": ["TVA", "définition", "champ d'application", "nature industrielle", "commerciale", "importation"]
+    },
+
+    {
+        "id": "Article 87 - Doctrine (Activités Agricoles)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 87) - SECTEUR AGRICOLE :\n\nPRINCIPE D'EXCLUSION :\nLe secteur agricole est hors champ TVA. La vente par un agriculteur des produits de sa récolte à l'état naturel (céréales, fruits, lait, miel) ou après une transformation située dans le prolongement normal de l'activité agricole n'est pas taxable.\n\nCAS D'IMPOSITION (Quand l'agriculteur devient industriel) :\nL'agriculteur devient assujetti à la TVA si :\n1. Les produits vendus ne proviennent pas de sa récolte ou de son cheptel (achat-revente).\n2. Il utilise des procédés industriels pour transformer les produits.\n\nEXEMPLES PRÉCIS :\n- Fromage/Beurre : Non taxable si fait avec le lait de son propre cheptel. Taxable s'il achète le lait à des tiers.\n- Miel : L'apiculteur est hors champ. Mais s'il fabrique des pains d'épices ou bonbons (ajout de sucre/farine), il devient taxable.\n- Pépiniériste : Non taxable sauf s'il fait de l'achat-revente de plantes sans culture.\n- Éleveur de chevaux : Hors champ (activité agricole). Mais l'entraîneur de chevaux est taxable si c'est une activité commerciale (hébergement/exploitation d'écurie).",
+        "source": "Note Circulaire 717 (Consolidée) - Art 87",
+        "type": "doctrine",
+        "tags": ["agriculture", "agriculteur", "élevage", "lait", "fromage", "miel", "apiculteur", "pépinière", "chevaux", "transformation"]
+    },
+
+    {
+        "id": "Article 87 - Doctrine (Immobilier et Actes Civils)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 87) - ACTES CIVILS & IMMOBILIER :\n\nPRINCIPE :\nLes actes purement civils sont hors champ TVA.\n\n1. LOCATIONS IMMOBILIÈRES :\n- Location nue (Terrain, appartement vide) : Acte civil = HORS CHAMP TVA.\n- Location meublée ou équipée (Local commercial, bureau aménagé, machines) : Acte commercial = SOUMIS À LA TVA.\n\n2. CESSION DE FONDS DE COMMERCE :\nLa cession du fonds (incorporel) est civile (hors champ TVA). Mais la vente du stock de marchandises qui accompagne la cession est soumise à la TVA.\n\n3. ŒUVRES D'ART :\nLa vente par l'artiste (peintre, sculpteur) est un acte civil (Hors champ). La vente par un galeriste ou commerçant est soumise à la TVA.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 87",
+        "type": "doctrine",
+        "tags": ["location nue", "location meublée", "immobilier", "fonds de commerce", "acte civil", "artiste", "oeuvres d'art", "terrain"]
+    },
+
+    {
+        "id": "Article 87 - Doctrine (Personnes Imposables)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 87) - PERSONNES IMPOSABLES :\n\nCRITÈRES :\nL'assujettissement ne dépend ni du statut juridique, ni de la nationalité, ni du caractère bénéficiaire. Même une opération occasionnelle est taxable.\n\nCAS SPÉCIAUX :\n1. SALARIÉS : Hors champ TVA car il y a un lien de subordination (pas d'indépendance).\n2. ÉTAT ET COLLECTIVITÉS :\n- Activités administratives (Passeports, État civil) : Hors champ.\n- Activités concurrentielles (Exploitation de parkings, location de salles des fêtes, distribution d'eau/électricité) : SOUMIS À LA TVA comme le privé.\n3. DOUANE (ADII) :\n- Vente de marchandises confisquées : Hors champ.\n- Vente de marchandises abandonnées (magasinage) : Soumis à la TVA.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 87",
+        "type": "doctrine",
+        "tags": ["personnes imposables", "salariés", "lien de subordination", "état", "collectivités locales", "douane", "indépendant", "occasionnel"]
+    },
+
+    {
+        "id": "Article 88 - Loi (Territorialité)",
+        "content": "Article 88.- Territorialité de la TVA (Lieu d'imposition).\n\nUne opération est réputée faite au Maroc (et donc soumise à la TVA) :\n1. POUR LES VENTES : Lorsque la livraison de la marchandise est effectuée au Maroc.\n2. POUR LES PRESTATIONS DE SERVICES : Lorsque la prestation fournie, le service rendu, le droit cédé ou l'objet loué sont EXPLOITÉS ou UTILISÉS au Maroc.\n\nLa TVA s'applique dans le territoire du Royaume (frontières terrestres et eaux territoriales).",
+        "source": "CGI 2025 - Art 88",
+        "type": "loi",
+        "tags": ["TVA", "territorialité", "lieu d'imposition", "livraison", "utilisation au maroc", "exploitation"]
+    },
+
+    {
+        "id": "Article 88 - Doctrine (Ventes de Biens)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 88) - VENTES DE MARCHANDISES :\n\nCRITÈRE DÉCISIF : La livraison au Maroc.\nUne vente est taxable si la marchandise est remise à l'acheteur sur le territoire marocain.\n\nSONT SANS EFFET sur la taxation (peu importe) :\n- Le lieu de conclusion du contrat.\n- Le lieu de paiement ou la monnaie (Devises ou Dirhams).\n- La nationalité du vendeur ou de l'acheteur.\n\nIMPORT/EXPORT :\n- Importation : Taxable (consommation au Maroc).\n- Exportation : Exonérée (la marchandise quitte le territoire).",
+        "source": "Note Circulaire 717 (Consolidée) - Art 88",
+        "type": "doctrine",
+        "tags": ["vente", "livraison", "marchandises", "import", "export", "paiement en devises", "facturation étranger"]
+    },
+
+    {
+        "id": "Article 88 - Doctrine (Services & Export)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 88) - PRESTATIONS DE SERVICES (RÈGLE GÉNÉRALE) :\n\nPRINCIPE : Le lieu d'utilisation prime.\nLe lieu où le service est matériellement exécuté importe peu. Ce qui compte, c'est où il est consommé/exploité.\n\nCAS 1 : EXPORTATION DE SERVICES (Non Taxable)\nSi une entreprise marocaine rend un service (ex: Centre d'appel, Étude d'ingénierie) pour un client à l'étranger et que le service est exploité à l'étranger : C'est une exportation exonérée de TVA (avec droit à déduction).\nExemple : Un centre d'appel à Casa qui traite des appels pour la France.\n\nCAS 2 : IMPORTATION DE SERVICES (Taxable)\nSi une entreprise étrangère rend un service (ex: Étude marketing) utilisé par une société marocaine au Maroc : L'opération est taxable au Maroc (généralement par retenue à la source ou auto-liquidation).",
+        "source": "Note Circulaire 717 (Consolidée) - Art 88",
+        "type": "doctrine",
+        "tags": ["prestations de services", "exportation de services", "centres d'appels", "ingénierie", "études", "offshoring"]
+    },
+
+    {
+        "id": "Article 88 - Doctrine (Cas Particuliers Services)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 88) - CAS PARTICULIERS DE SERVICES :\n\n1. INTÉRÊTS DE PRÊTS :\nLes intérêts payés par une entreprise marocaine à une banque étrangère sont soumis à la TVA (le capital est utilisé au Maroc).\n\n2. FORMATION DU PERSONNEL À L'ÉTRANGER :\nUne entreprise marocaine envoie ses salariés en formation en France. Bien que la formation ait lieu physiquement en France, elle est TAXABLE à la TVA marocaine. Raison : C'est un investissement en capital humain qui sera exploité au Maroc pour la productivité de l'entreprise.\n\n3. DROITS D'AUTEUR & BREVETS :\n- Cession par l'auteur (personne physique) : Acte civil = HORS CHAMP TVA.\n- Cession par une entreprise : Acte commercial = TAXABLE si le droit est utilisé au Maroc.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 88",
+        "type": "doctrine",
+        "tags": ["formation à l'étranger", "intérêts", "prêts étrangers", "droits d'auteur", "brevets", "licences", "logiciels"]
+    },
+
+    {
+        "id": "Article 88 - Doctrine (Services Numériques & LF 2024)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 88) - SERVICES NUMÉRIQUES DÉMATÉRIALISÉS (Mise à jour LF 2024) :\n\nNOUVEAU CRITÈRE : LA RÉSIDENCE DU CONSOMMATEUR.\nPour les services fournis à distance par des plateformes étrangères (Netflix, Spotify, Cloud, Jeux, VOD, Logiciels), l'opération est réputée faite au Maroc si le client a son domicile fiscal ou sa résidence au Maroc.\n\nCONSÉQUENCES :\n- Même si le client est physiquement à l'étranger (ex: en vacances) au moment du téléchargement, la TVA marocaine est due.\n- Sont visés : Streaming, hébergement web, logiciels, applications, jeux en ligne.\n\nCONTRE-EXEMPLE (Consommation physique) :\nSi le service est physiquement indissociable du lieu étranger (ex: Réservation d'hôtel à Paris, Location de voiture en France), il n'y a PAS de TVA marocaine, même si c'est réservé en ligne depuis le Maroc.",
+        "source": "Note Circulaire 735 (LF 2024) intégrée à la NC 717 - Art 88",
+        "type": "doctrine",
+        "tags": ["services numériques", "digital", "LF 2024", "streaming", "netflix", "spotify", "cloud", "logiciels", "résidence fiscale", "consommateur", "téléchargement"]
+    },
+
+    {
+        "id": "Article 89 - Loi (Catégories Imposables)",
+        "content": "Article 89.- Opérations obligatoirement imposables à la TVA.\n\nSont soumises à la TVA :\n1. LES BIENS MEUBLES : Ventes par les fabricants, importateurs et commerçants grossistes (ou détaillants dépassant le seuil).\n2. LES BIENS IMMEUBLES : Travaux immobiliers, lotissement, promotion immobilière.\n3. LES LIVRAISONS À SOI-MÊME (LASM).\n4. LES PRESTATIONS DE SERVICES : Toute opération qui n'est pas une vente de biens (Travaux, locations, hôtellerie, finance, professions libérales).",
+        "source": "CGI 2025 - Art 89",
+        "type": "loi",
+        "tags": ["opérations imposables", "biens meubles", "immobilier", "prestations de services", "LASM", "catégories tva"]
+    },
+
+
+    {
+        "id": "Article 89 - Doctrine (Biens Meubles & Commerçants)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 89) - BIENS MEUBLES & COMMERÇANTS :\n\n1. QUI EST IMPOSABLE ?\n- Les fabricants et entrepreneurs de manufacture (y compris ceux qui font de l'emballage/conditionnement).\n- Les importateurs (quel que soit leur CA).\n- Les commerçants grossistes.\n- Les commerçants détaillants dont le Chiffre d'Affaires (CA) annuel est supérieur ou égal à 2.000.000 DH.\n\n2. RÈGLE DU SEUIL DE 2.000.000 DH :\n- Le seuil inclut TOUT le CA (Taxable + Exonéré + Hors Champ). Si un épicier vend pour 1M de pain (exonéré) et 1.5M de sodas (taxable), son total est 2.5M -> Il devient assujetti à la TVA.\n- Une fois le seuil franchi, il reste assujetti tant que son CA ne baisse pas sous le seuil pendant 3 années consécutives.\n\n3. DÉCHETS D'INDUSTRIE :\nLes déchets suivent le régime du produit principal. Si le produit est taxable, la vente des déchets est taxable.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 89",
+        "type": "doctrine",
+        "tags": ["commerçants", "seuil tva", "2 millions", "chiffre d'affaires", "grossiste", "détaillant", "importateur", "fabricant", "conditionnement", "déchets"]
+    },
+
+
+    {
+        "id": "Article 89 - Doctrine (Immobilier & Construction)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 89) - IMMOBILIER :\n\n1. TRAVAUX IMMOBILIERS :\nTaxables (Construction, réfection, électricité, plomberie).\n\n2. LOTISSEMENT (Viabilisation de terrains) :\n- Si le propriétaire viabilise pour vendre : C'est une Livraison à Soi-Même (LASM) taxable sur le coût des travaux.\n- Si les travaux sont faits par un tiers : La TVA est payée sur la facture du tiers.\n\n3. PROMOTION IMMOBILIÈRE :\n- Définition : Toute personne qui édifie des immeubles pour la vente ou la location.\n- Extension (depuis 2017) : La vente de constructions INACHEVÉES (en cours de travaux) est aussi soumise à la TVA.\n- Base imposable : Prix de vente total.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 89",
+        "type": "doctrine",
+        "tags": ["immobilier", "btp", "construction", "lotissement", "viabilisation", "promoteur immobilier", "constructions inachevées", "lasm immobilier"]
+    },
+
+
+    {
+        "id": "Article 89 - Doctrine (Hôtels & Restaurants)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 89) - HÔTELLERIE & RESTAURATION :\n\n1. HÉBERGEMENT :\nTout hébergement touristique (Hôtel, Riad, Motel, Gîte) est soumis à la TVA.\n\n2. CONSOMMATION SUR PLACE :\n- La vente de denrées ou boissons à consommer sur place est TAXABLE.\n- Distinction Épicier vs Café : Si l'établissement a des agencements (tables, chaises) pour consommer, c'est taxable. Si c'est juste de la vente à emporter (épicerie) sans agencement, c'est de la vente en l'état (soumise au seuil de 2M DH).",
+        "source": "Note Circulaire 717 (Consolidée) - Art 89",
+        "type": "doctrine",
+        "tags": ["hôtellerie", "restauration", "café", "consommation sur place", "tourisme", "hébergement"]
+    },
+
+    {
+        "id": "Article 89 - Doctrine (Locations Immobilières)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 89) - LOCATIONS IMMOBILIÈRES :\n\nC'est un régime complexe. Principes :\n\n1. LOCATION NUE (Vide) :\nEn principe civile et HORS CHAMP TVA.\n\n2. LOCATION MEUBLÉE OU ÉQUIPÉE :\nToujours TAXABLE à la TVA. (Ex: Appartement meublé, Salle des fêtes équipée, Clinique équipée, Hôtel).\n\n3. LOCAUX PROFESSIONNELS (Bureaux, Commerces) :\n- Si le local est ÉQUIPÉ (matériel, mobilier pro) : TAXABLE.\n- Si le local est NU mais dans un MALL (Centre commercial géré unifié) : TAXABLE (depuis 2017).\n- Si le local est NU mais comprend un FONDS DE COMMERCE (enseigne, clientèle) : TAXABLE.\n- Nouveauté LF 2024 : La location de locaux nus professionnels est TAXABLE si le propriétaire a déduit la TVA lors de la construction/achat.",
+        "source": "Note Circulaire 717 (Mise à jour LF 2017 & 2024) - Art 89",
+        "type": "doctrine",
+        "tags": ["location", "immobilier locatif", "mall", "centre commercial", "location meublée", "location nue", "fonds de commerce", "locaux professionnels"]
+    },
+
+    {
+        "id": "Article 89 - Doctrine (Banques & Finance Participative)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 89) - BANQUES & FINANCE :\n\n1. OPÉRATIONS CLASSIQUES :\nIntérêts, commissions de change, gestion de compte sont soumis à la TVA.\n\n2. FINANCE PARTICIPATIVE (Islamique) :\nSont explicitement taxables :\n- MOURABAHA : Marge bénéficiaire de la banque.\n- IJARA (Crédit-bail) : Les loyers.\n- MOUCHARAKA : La part de profit de la banque.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 89",
+        "type": "doctrine",
+        "tags": ["banque", "finance", "intérêts", "mourabaha", "ijara", "moucharaka", "finance participative", "finance islamique", "commissions"]
+    },
+
+
+    {
+        "id": "Article 89 - Doctrine (Professions Libérales)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 89) - PROFESSIONS LIBÉRALES :\n\nSont obligatoirement soumis à la TVA (quel que soit le chiffre d'affaires, sauf franchise art 91) :\n- Avocats, Notaires, Huissiers, Adouls.\n- Architectes, Géomètres, Ingénieurs.\n- Vétérinaires, Experts-comptables.\n\nCes professions ne peuvent pas se prévaloir du caractère civil de leur activité pour échapper à la TVA.",
+        "source": "Note Circulaire 717 (Consolidée) - Art 89",
+        "type": "doctrine",
+        "tags": ["professions libérales", "avocat", "notaire", "architecte", "expert-comptable", "adoul", "vétérinaire"]
+    },
+
+
+    {
+        "id": "Article 90 - Loi (Option TVA)",
+        "content": "Article 90.- Opérations imposables par option (Assujettissement volontaire).\n\nCertaines personnes, normalement exonérées ou hors champ, peuvent demander à payer la TVA volontairement (Option).\n\nBÉNÉFICIAIRES :\n1. Les exportateurs (pour bénéficier du remboursement/suspension).\n2. Les petits fabricants et prestataires de services (CA <= 500.000 DH).\n3. Les revendeurs en l'état (sauf produits de première nécessité comme pain/lait).\n4. Les bailleurs qui louent des locaux nus à usage professionnel.",
+        "source": "CGI 2025 - Art 90",
+        "type": "loi",
+        "tags": ["option tva", "assujettissement volontaire", "exportateurs", "bailleurs", "petites entreprises"]
+    },
+
+
+    {
+        "id": "Article 90 - Doctrine (Intérêt & Modalités)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 90) - INTÉRÊT DE L'OPTION :\n\nPOURQUOI PAYER LA TVA VOLONTAIREMENT ?\n1. Pour récupérer la TVA sur les achats (Droit à déduction). Cela baisse les coûts de production.\n2. Pour transmettre la TVA aux clients (si les clients sont des entreprises, ils préfèrent recevoir une facture avec TVA pour la récupérer).\n3. Pour les exportateurs : Permet d'acheter en suspension de taxe (HT) ou de demander le remboursement du butoir.\n\nMODALITÉS :\n- Demande sur imprimé-modèle au service des impôts.\n- Prend effet 30 jours après le dépôt.\n- L'option peut être PARTIELLE (sur une seule activité, ou même sur un seul client/marché).",
+        "source": "Note Circulaire 717 (Consolidée) - Art 90",
+        "type": "doctrine",
+        "tags": ["avantage option", "déduction tva", "remboursement tva", "option partielle", "formalités", "30 jours"]
+    },
+
+
+    {
+        "id": "Article 90 - Doctrine (Petits Fabricants)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 90) - PETITS FABRICANTS & PRESTATAIRES :\n\nCIBLE :\nLes fabricants et prestataires réalisant un Chiffre d'Affaires annuel <= 500.000 DH. Ils sont normalement hors champ (exonérés sans droit à déduction).\n\nRÈGLE DE L'OPTION :\n- Ils peuvent opter pour devenir assujettis.\n- DURÉE DE L'ENGAGEMENT : L'option est maintenue pour une période minimale de 3 ANNÉES CONSÉCUTIVES. On ne peut pas changer d'avis avant 3 ans.",
+        "source": "Note Circulaire 717 (Mise à jour LF 2020) - Art 90",
+        "type": "doctrine",
+        "tags": ["petits fabricants", "seuil 500000", "durée option", "3 ans", "engagement"]
+    },
+
+
+    {
+        "id": "Article 90 - Doctrine (Location Professionnelle)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 90) - LOCATION DE LOCAUX NUS PROFESSIONNELS :\n\nNOUVEAUTÉ (LF 2018) :\nLes bailleurs louant des locaux nus (non équipés) à usage professionnel peuvent opter pour la TVA.\n\nBUT :\nPermet au propriétaire de récupérer la TVA payée sur la construction de l'immeuble.\n\nATTENTION (PIÈGE) :\nContrairement aux autres options (3 ans), l'option pour la location professionnelle est IRRÉVOCABLE. Une fois exercée, on ne peut plus revenir en arrière tant que le local est loué.",
+        "source": "Note Circulaire 717 (Mise à jour LF 2018) - Art 90",
+        "type": "doctrine",
+        "tags": ["location nue", "locaux professionnels", "option irrévocable", "immobilier", "déduction construction"]
+    },
+
+
+    {
+        "id": "Article 91 - Loi & Doctrine (Alimentation)",
+        "content": "Article 91.- Exonérations SANS droit à déduction (Produits de base).\n\nPRINCIPE :\nLe vendeur ne facture pas de TVA, mais ne peut pas récupérer la TVA sur ses propres achats. C'est une exonération 'finale'.\n\nPRODUITS ALIMENTAIRES EXONÉRÉS :\n1. Pain, couscous, semoules, farines (servant à l'alimentation humaine).\n2. Lait (frais, conservé, en poudre - LF 2024), Beurre animal (LF 2024), Fromage artisanal.\n3. Sucre brut, Dattes conditionnées au Maroc.\n4. Produits de la pêche frais/congelés (non transformés) et Conserves de sardines (LF 2024).\n5. Viande fraîche ou congelée.\n6. Huile d'olive artisanale (pressée traditionnellement).\n\nNOUVEAUTÉS LF 2024 :\nPassage de certains produits du taux réduit (7% ou 14%) à l'exonération totale : Beurre animal, Conserves de sardines, Lait en poudre, Savon de ménage.",
+        "source": "CGI 2025 & NC 717 (Mise à jour LF 2024) - Art 91",
+        "type": "loi",
+        "tags": ["exonération", "sans droit à déduction", "pain", "lait", "beurre", "sardines", "viande", "sucre", "produits de base", "alimentation", "LF 2024"]
+    },
+
+
+
+    {
+        "id": "Article 91 - Loi & Doctrine (Santé)",
+        "content": "Article 91.- Exonérations (Santé & Médical).\n\nSont exonérés sans droit à déduction :\n1. PRESTATIONS MÉDICALES :\n- Médecins, dentistes, infirmiers, sages-femmes, kinésithérapeutes.\n- Cliniques, maisons de santé, laboratoires d'analyses médicales.\n- Actes médicaux et chirurgicals.\n\n2. MATÉRIEL SPÉCIFIQUE :\n- Appareils pour handicapés (fauteuils, prothèses).\n- Implants cochléaires (depuis 2020).\n\nPRECISION IMPORTANTE :\nL'exonération couvre les soins. Mais si une clinique vend des produits non liés aux soins ou loue une boutique, c'est taxable. Les actes de chirurgie esthétique à but purement non thérapeutique peuvent être sujets à discussion selon l'interprétation, mais le principe reste l'exonération des actes médicaux.",
+        "source": "CGI 2025 - Art 91",
+        "type": "loi",
+        "tags": ["médecin", "clinique", "dentiste", "santé", "laboratoire", "analyse médicale", "handicap", "implants", "exonération médicale"]
+    },
+
+
+    {
+        "id": "Article 91 - Loi & Doctrine (Education & Culture)",
+        "content": "Article 91.- Exonérations (Éducation & Culture).\n\n1. LIVRES & PRESSE :\n- Journaux, publications, livres, musique imprimée.\n- Films documentaires ou éducatifs.\n\n2. FOURNITURES SCOLAIRES (Grand changement LF 2024) :\n- Sont désormais exonérées (au lieu de 7%) les fournitures scolaires et les matières entrant dans leur composition.\n- Liste : Cahiers, ardoises, stylos, trousses, cartables, géométrie, colles écolier, etc.\n- Condition pour le fabricant : Tenir un compte matière et demander une attestation d'exonération.\n\n3. ENSEIGNEMENT :\nLes cours dispensés par les établissements privés (écoles, universités) sont généralement exonérés (attention, le transport scolaire ou la restauration peuvent être taxables selon les conditions).",
+        "source": "CGI 2025 & NC 717 (Mise à jour LF 2024) - Art 91",
+        "type": "loi",
+        "tags": ["livres", "presse", "fournitures scolaires", "école", "cahiers", "stylos", "LF 2024", "culture", "enseignement"]
+    },
+
+
+
+    {
+        "id": "Article 91 - Doctrine (Seuil Professions Libérales)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 91) - PETITS PRESTATAIRES & PROFESSIONS LIBÉRALES :\n\nLE SEUIL DE 500.000 DH (Mise à jour LF 2023) :\nLes professions réglementées (Avocats, Notaires, Architectes, Ingénieurs, Topographes, Vétérinaires...) bénéficient d'une exonération de TVA si leur Chiffre d'Affaires annuel est INFÉRIEUR ou ÉGAL à 500.000 DH.\n\nMÉCANISME :\n- CA <= 500.000 DH : Exonéré (pas de TVA facturée, pas de déduction).\n- CA > 500.000 DH : Assujettissement obligatoire à la TVA.\n- Option possible : Ils peuvent opter pour payer la TVA même en dessous du seuil (Art 90).",
+        "source": "Note Circulaire 717 (Mise à jour LF 2023) - Art 91",
+        "type": "doctrine",
+        "tags": ["professions libérales", "avocat", "architecte", "notaire", "seuil 500000", "petite entreprise", "franchise tva"]
+    },
+
+
+
+    {
+        "id": "Article 91 - Loi & Doctrine (Finance)",
+        "content": "Article 91.- Exonérations (Finance & Assurances).\n\nSont exonérés sans droit à déduction :\n1. CRÉDIT & BANQUE :\n- Intérêts des prêts à l'État.\n- Intérêts des prêts aux étudiants (études au Maroc ou à l'étranger).\n- Opérations des associations de MICROCRÉDIT.\n\n2. ASSURANCES :\n- Opérations d'assurances soumises à la Taxe sur les Contrats d'Assurance (TCA).\n- Assurances TAKAFUL (Finance participative) : Exonération alignée sur l'assurance classique pour éviter la double taxation.",
+        "source": "CGI 2025 - Art 91",
+        "type": "loi",
+        "tags": ["microcrédit", "prêt étudiant", "assurance", "takaful", "finance", "intérêt", "banque"]
+    },
+
+
+
+    {
+        "id": "Article 91 - Loi (Divers)",
+        "content": "Article 91.- Exonérations Diverses.\n\nSont exonérés :\n1. MÉTAUX DE RÉCUPÉRATION (Ferraille) : Exonération rétablie en 2022 pour les déchets métalliques usagés (pas les déchets neufs d'industrie).\n2. COOPÉRATIVES : Exonérées si elles respectent leurs statuts (CA plafonné ou matières premières exclusivement des adhérents - voir conditions IS).\n3. TAPIS ARTISANAUX de production locale.",
+        "source": "CGI 2025 - Art 91",
+        "type": "loi",
+        "tags": ["métaux de récupération", "ferraille", "coopératives", "tapis", "artisanat", "déchets"]
+    },
+
+
+    {
+        "id": "Article 92 - Loi (Principe)",
+        "content": "Article 92.- Exonérations AVEC droit à déduction (Le régime de faveur).\n\nPRINCIPE :\nC'est le régime le plus avantageux du code fiscal. L'entreprise ne facture pas de TVA sur ses ventes (Taux 0%), mais elle conserve le droit de récupérer (déduire ou demander le remboursement) de la TVA payée sur ses achats.\n\nBÉNÉFICIAIRES PRINCIPAUX :\n1. Les exportateurs de biens et services.\n2. Les investisseurs (achat de matériel neuf).\n3. Le secteur agricole (matériel).\n4. Le logement social.\n5. Les médicaments (LF 2024).",
+        "source": "CGI 2025 - Art 92",
+        "type": "loi",
+        "tags": ["exonération", "droit à déduction", "remboursement tva", "régime favorable", "export", "investissement"]
+    },
+
+
+
+    {
+        "id": "Article 92 - Doctrine (Exportations)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 92) - EXPORTATIONS :\n\n1. BIENS (MARCHANDISES) :\nL'exportation est exonérée. Preuve requise : Titres de transport, documents douaniers, avis d'exportation.\n\n2. SERVICES (Le point critique) :\nLes services sont exonérés s'ils sont « exploités ou utilisés à l'étranger ».\n- Exemples éligibles : Centres d'appels (Offshoring), développement informatique pour client étranger, études pour projet à l'étranger.\n- Condition de forme : Paiement en devises étrangères justifié.\n\n3. AVITAILLEMENT :\nLes ventes de carburant/vivres aux navires et avions assurant des liaisons internationales sont assimilées à des exportations (exonérées).",
+        "source": "Note Circulaire 717 (Consolidée) - Art 92",
+        "type": "doctrine",
+        "tags": ["exportation", "services à l'export", "offshoring", "paiement en devises", "call center", "informatique", "avitaillement"]
+    },
+
+
+    {
+        "id": "Article 92 - Doctrine (Biens d'Investissement)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 92) - BIENS D'INVESTISSEMENT :\n\nLE DISPOSITIF « 36 MOIS » :\nLes nouvelles entreprises peuvent acheter leurs biens d'équipement (machines, matériel) en exonération de TVA (HT) pendant une durée de 36 mois à compter du début d'activité.\n\nCONDITIONS :\n1. Biens immobilisables (inscrits en compte classe 2).\n2. Conservés pendant 5 ans.\n3. Demande d'attestation d'achat en exonération auprès des impôts.\n\nNOUVEAUTÉ LF 2024 (GARANTIES) :\nPour lutter contre la fraude, l'administration exige désormais des « garanties suffisantes » (caution bancaire, nantissement) pour délivrer l'attestation d'exonération.\n\nEXCLUSIONS :\nLes véhicules de tourisme des agences de location de voitures ne bénéficient PAS de cette exonération.",
+        "source": "Note Circulaire 717 (Mise à jour LF 2024) - Art 92",
+        "type": "doctrine",
+        "tags": ["investissement", "biens d'équipement", "36 mois", "début d'activité", "attestation exonération", "garanties", "caution bancaire", "LF 2024"]
+    },
+
+
+
+    {
+        "id": "Article 92 - Loi & Doctrine (Matériel Agricole)",
+        "content": "Article 92.- Exonérations (Matériel Agricole).\n\nLISTE DES BIENS EXONÉRÉS (Avec droit à déduction) :\nL'objectif est de mécaniser l'agriculture. Sont exonérés :\n- Tracteurs, Moissonneuses-batteuses.\n- Matériel d'irrigation (Goutte-à-goutte, pivots, rampes).\n- Pompes solaires (Énergie renouvelable).\n- Filets de protection, serres.\n- Matériel de traite, tanks à lait.\n- Produits phytosanitaires.\n\nFormalité : Nécessite une facture proforma et une demande d'attestation.",
+        "source": "CGI 2025 - Art 92",
+        "type": "loi",
+        "tags": ["agriculture", "tracteur", "irrigation", "goutte à goutte", "pompe solaire", "serre", "phyto", "élevage"]
+    },
+
+
+
+    {
+        "id": "Article 92 - Doctrine (Médicaments & Santé LF 2024)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 92) - SANTÉ & PHARMA (LF 2024) :\n\nGRAND CHANGEMENT 2024 :\nAvant, certains médicaments étaient à 7%, d'autres à 0%. Désormais, TOUS les produits pharmaceutiques et leurs emballages non récupérables sont exonérés AVEC droit à déduction.\n\nCONSÉQUENCE :\nLes pharmacies et laboratoires n'appliquent plus de TVA sur les ventes de médicaments, mais peuvent se faire rembourser la TVA sur leurs achats (intrants, investissements).\n\nAUTRES BIENS MÉDICAUX :\nSont aussi exonérés les équipements d'hémodialyse, les pompes, les cathéters (généralisation LF 2024).",
+        "source": "Note Circulaire 717 (Mise à jour LF 2024) - Art 92",
+        "type": "doctrine",
+        "tags": ["médicaments", "pharmacie", "LF 2024", "hémodialyse", "santé", "produits pharmaceutiques", "emballages"]
+    },
+
+
+    {
+        "id": "Article 92 - Doctrine (Logement Social)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 92) - LOGEMENT SOCIAL :\n\nCRITÈRES DE L'EXONÉRATION (Côté Promoteur) :\nLes travaux de construction de logements sociaux sont exonérés si :\n1. Superficie couverte : Entre 50 et 80 m².\n2. Prix de vente : Maximum 250.000 DH HT.\n3. Convention signée avec l'État.\n\nAVANTAGE :\nLe promoteur récupère la TVA sur le ciment/fer, mais vend l'appartement sans TVA. L'acquéreur bénéficie aussi d'une aide directe (voir Art 93 et nouvelles aides au logement).",
+        "source": "CGI 2025 - Art 92",
+        "type": "doctrine",
+        "tags": ["logement social", "immobilier", "250000", "50 à 80 m2", "promotion immobilière", "convention état"]
+    },
+
+
+
+    {
+        "id": "Article 92 - Doctrine (ZAI / Zones Franches)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 92) - ZONES D'ACCÉLÉRATION INDUSTRIELLE (ZAI) :\n\nRÉGIME :\n1. Ventes À DESTINATION des ZAI : Exonérées (considérées comme export).\n2. Ventes ENTRE entreprises des ZAI : Exonérées.\n3. Ventes DEPUIS la ZAI VERS le Maroc : Taxables (importation).\n\nTRAVAUX :\nLes travaux de construction/montage réalisés par une entreprise locale À L'INTÉRIEUR de la zone franche pour un client installé sont exonérés.",
+        "source": "CGI 2025 - Art 92",
+        "type": "doctrine",
+        "tags": ["ZAI", "zone franche", "tanger med", "kenitra atlantic", "export indirect", "sous-traitance"]
+    },
+
+
+    {
+        "id": "Article 93 - Loi (Logement Social)",
+        "content": "Article 93.- Conditions d'exonération du Logement Social.\n\nMÉCANISME DE L'AIDE :\nL'exonération de TVA profite à l'acquéreur mais le montant est versé par l'État directement au notaire via le promoteur/banque.\n\nCONDITIONS ACQUÉREUR :\n1. Le logement doit être acquis auprès d'un promoteur ayant une convention avec l'État.\n2. Le compromis et la vente définitive doivent être notariés.\n3. L'acquéreur doit s'engager à affecter le logement à son HABITATION PRINCIPALE pendant 4 ANS.\n4. Il ne doit pas être propriétaire d'un autre logement dans la même ville (non assujetti à la taxe d'habitation/revenus fonciers).\n\nGARANTIE ÉTAT :\nUne hypothèque est inscrite au profit de l'État pour garantir le paiement de la TVA pendant 4 ans. La mainlevée n'est délivrée qu'après 4 ans sur preuve d'occupation (certificat de résidence, factures eau/élec).",
+        "source": "CGI 2025 & NC 717 - Art 93",
+        "type": "loi",
+        "tags": ["logement social", "hypothèque", "notaire", "habitation principale", "4 ans", "mainlevée", "convention état", "aide état"]
+    },
+
+
+
+    {
+        "id": "Article 93 - Doctrine (Mourabaha & Ijara Logement)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 93) - LOGEMENT SOCIAL & FINANCE PARTICIPATIVE :\n\nPRINCIPE :\nLes acquéreurs utilisant un financement participatif (Banque Islamique) bénéficient de la même exonération de TVA que l'achat direct.\n\n1. MOURABAHA :\nLa banque achète le logement et le revend au client. Le contrat de vente doit mentionner le montant de la TVA prise en charge par l'État.\n\n2. IJARA MOUNTAHIA BITAMLIK (Location-Accession) :\n- Spécificité : Le transfert de propriété se fait à la fin. L'engagement d'habitation principale de 4 ans commence dès la conclusion du contrat Ijara.\n- Résiliation : Si le contrat est résilié avant 4 ans, la banque doit trouver un autre acquéreur éligible dans les 60 jours, sinon elle doit rembourser la TVA à l'État.",
+        "source": "Note Circulaire 717 (Mise à jour LF 2019) - Art 93",
+        "type": "doctrine",
+        "tags": ["finance participative", "banque islamique", "mourabaha", "ijara", "logement social", "ijara mountahia bitamlik"]
+    },
+
+
+    {
+        "id": "Article 93 - Loi (Coopératives)",
+        "content": "Article 93.- Conditions d'exonération des Coopératives.\n\nPour être exonérée de TVA, une coopérative doit respecter l'une des conditions suivantes :\n1. MATIÈRES PREMIÈRES : Ses activités se limitent à collecter et vendre les matières premières de ses adhérents (sans transformation).\n2. TRANSFORMATION (Le Seuil) : Si elle transforme les produits, son Chiffre d'Affaires annuel doit être INFÉRIEUR à 10.000.000 DH (10 millions de dirhams) hors taxe.\n3. SERVICES AGRICOLES (Nouveauté LF 2024) : Si elle fournit des services liés à l'agriculture (labour, récolte...), elle est exonérée (selon formalités réglementaires).",
+        "source": "CGI 2025 & NC 717 (Mise à jour LF 2024) - Art 93",
+        "type": "loi",
+        "tags": ["coopérative", "seuil 10 millions", "agriculture", "transformation", "matières premières", "LF 2024"]
+    },
+
+
+    {
+        "id": "Article 93 - Doctrine (Procédure Mainlevée)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 93) - PROCÉDURE DE MAINLEVÉE (Logement Social) :\n\nOBLIGATION :\nAprès 4 ans d'occupation, l'acquéreur doit demander la mainlevée de l'hypothèque pour libérer son titre foncier.\n\nDOCUMENTS EXIGÉS :\n- Demande de mainlevée.\n- Copie du contrat de vente.\n- Preuve d'habitation continue : Carte nationale (CIN) avec l'adresse du logement, ou Certificat de résidence, ou Quittances d'eau/électricité couvrant la période, ou Taxe de services communaux.\n\nSANCTION :\nSi l'acquéreur vend ou loue le logement avant 4 ans, ou s'il ne demande pas la mainlevée, l'État récupère le montant de la TVA + Pénalités et majorations.",
+        "source": "Note Circulaire 717 - Art 93",
+        "type": "doctrine",
+        "tags": ["mainlevée", "sanction", "remboursement tva", "hypothèque état", "certificat de résidence", "cin"]
+    },
+
+    {
+        "id": "Article 94 - Loi (Principes & Éligibilité)",
+        "content": "Article 94.- Régime Suspensif (Achats en suspension de TVA).\n\nNATURE DU RÉGIME :\nCe n'est PAS une exonération définitive. C'est une SUSPENSION de la taxe pour éviter le décaissement de trésorerie. La taxe devient exigible immédiatement si les conditions (export effectif) ne sont plus remplies.\n\nBÉNÉFICIAIRES :\n1. Entreprises exportatrices de PRODUITS.\n2. Entreprises exportatrices de SERVICES.\n\nCONDITION SINE QUA NON :\nL'entreprise doit être CATÉGORISÉE (selon l'article 19 du décret TVA) et présenter des garanties de transparence. Elle doit être à jour de ses déclarations et paiements fiscaux (Art 164 CGI).\n\nCHAMP D'APPLICATION (Achats autorisés) :\nMarchandises, matières premières, emballages irrécupérables et services nécessaires à l'exportation. Sont exclus les biens non déductibles (Art 106 CGI).",
+        "source": "CGI 2025 & NC 717 - Art 94",
+        "type": "loi",
+        "tags": [
+            "régime suspensif",
+            "exportateur",
+            "catégorisation fiscale",
+            "suspension tva",
+            "trésorerie"
+        ]
+    },
+    {
+        "id": "Article 94 - Loi (Le Plafond N-1)",
+        "content": "Article 94.- Limite du montant des achats en suspension.\n\nLE PLAFOND DE VERRE :\nL'autorisation d'achat en suspension est limitée au montant du Chiffre d'Affaires réalisé à l'exportation au cours de l'année écoulée (Année N-1).\n\nIMPACT OPÉRATIONNEL :\nCe CA Export N-1 constitue le plafond maximal d'achats HT pour l'année en cours. Si l'entreprise prévoit une croissance forte de ses exports, le surplus d'achats devra supporter la TVA (avance de trésorerie).",
+        "source": "CGI 2025 & NC 717 - Art 94",
+        "type": "loi",
+        "tags": [
+            "plafond n-1",
+            "limite achat",
+            "chiffre d'affaires export",
+            "budget achat"
+        ]
+    },
+    {
+        "id": "Article 94 - Doctrine (Procédure Demande)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 94) - PROCÉDURE D'OBTENTION :\n\nLA DEMANDE :\nÀ déposer au service local des impôts (siège ou établissement) à tout moment.\n\nPIÈCES REQUISES :\n- Factures proforma (besoins réels).\n- Liste des fournisseurs (Raison sociale, ID Fiscal, Adresse).\n- Justification du CA Export N-1.\n- Pour les Services : Copie du contrat et de l'engagement d'exportation.\n\nLIVRABLE :\nL'administration délivre une 'Attestation d'achat en suspension' en triple exemplaire (Fournisseur / Demandeur / Impôts). Validité : Année de délivrance uniquement.\n\nFORMALISME FACTURE :\nLe fournisseur doit apposer le cachet : « Vente en suspension de la TVA en vertu de l'article 94 du CGI » sur la facture.",
+        "source": "Note Circulaire 717 - Art 94",
+        "type": "doctrine",
+        "tags": [
+            "attestation fiscale",
+            "demande suspension",
+            "facture proforma",
+            "formalime facture",
+            "cachet tva"
+        ]
+    },
+    {
+        "id": "Article 94 - Doctrine (Compte Matières & Risques)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 94) - SUIVI ET RÉGULARISATION :\n\nOBLIGATION CRITIQUE (Le Compte Matières) :\nL'entreprise DOIT tenir un compte matières. Ce document doit tracer :\n1. Quantités achetées en suspension.\n2. Quantités effectivement utilisées pour l'export.\n3. Produits finis en stock à la clôture.\n\nLE PIÈGE (Détournement) :\nSi des biens achetés en suspension sont finalement vendus localement (ou non exportés), la TVA devient immédiatement exigible.\n\nSANCTION / RÉGULARISATION :\nL'entreprise doit reverser spontanément la TVA non payée à l'achat.\nDélai : Avant la fin du mois suivant la livraison de la marchandise. Sinon : pénalités et majorations.",
+        "source": "Note Circulaire 717 - Art 94",
+        "type": "doctrine",
+        "tags": [
+            "compte matières",
+            "fraude tva",
+            "régularisation",
+            "vente locale",
+            "stock",
+            "contrôle fiscal"
+        ]
+    },
+
+    {
+        "id": "Article 95 - Loi (Régime Encaissement)",
+        "content": "Article 95.- Le Fait Générateur de la TVA (Régime de Droit Commun).\n\nPRINCIPE (L'Encaissement) :\nLe fait générateur est constitué par l'ENCAISSEMENT TOTAL OU PARTIEL du prix des marchandises, des travaux ou des services.\n\nIMPACT TRÉSORERIE :\nVous ne devez reverser la TVA à l'État que lorsque vous avez réellement reçu l'argent du client (virement, chèque encaissé, espèces). C'est le régime par défaut, favorable au Cash-Flow car vous ne faites pas l'avance de la taxe.\n\nCAS PARTICULIERS (Sans cash) :\nEn cas de paiement par compensation, échange ou livraison à soi-même, le fait générateur est le moment de la LIVRAISON des marchandises ou de l'achèvement des travaux.",
+        "source": "CGI 2025 & NC 717 - Art 95",
+        "type": "loi",
+        "tags": [
+            "fait générateur",
+            "encaissement",
+            "trésorerie",
+            "compensation",
+            "droit commun"
+        ]
+    },
+    {
+        "id": "Article 95 - Loi (Option Débits)",
+        "content": "Article 95.- L'Option pour le Régime des Débits.\n\nMÉCANISME :\nLes contribuables peuvent opter pour payer la TVA d'après les débits, ce qui coïncide généralement avec la FACTURATION (ou l'inscription en comptabilité), sans attendre le paiement du client.\n\nCONDITIONS D'OPTION :\n- Déclaration à faire avant le 1er janvier ou dans les 30 jours suivant le début d'activité.\n- L'option est irrévocable en cours d'année.\n\nLE PIÈGE (Avance de Trésorerie) :\nSi vous facturez mais que le client vous paie à 90 jours, vous devez AVANCER la TVA à l'État. C'est dangereux pour la trésorerie sauf si vous êtes payé comptant.\n\nPOINT CRITIQUE (Encaissement anticipé) :\nMême sous le régime des débits, si un encaissement (acompte) précède la facture, la taxe est due immédiatement sur le montant encaissé.",
+        "source": "CGI 2025 & NC 717 - Art 95",
+        "type": "loi",
+        "tags": [
+            "régime des débits",
+            "facturation",
+            "option fiscale",
+            "avance tva",
+            "acompte"
+        ]
+    },
+    {
+        "id": "Article 95 - Doctrine (Moyens de Paiement)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 95) - DATE D'EXIGIBILITÉ SELON LE PAIEMENT :\n\n1. CHÈQUES & EFFETS :\nLe fait générateur est l'encaissement EFFECTIF (date valeur banque), et non la date de remise du chèque ou de l'effet.\n\n2. AVANCES & ACOMPTES :\nIls sont taxables immédiatement dès leur réception, car ils marquent la conclusion du contrat.\n\n3. ARRHES (Exception) :\nContrairement aux acomptes, les arrhes sont une faculté de dédit. Si la vente est annulée, ils deviennent des dommages-intérêts (non taxables à la TVA).\n\n4. COMPENSATION FINANCIÈRE :\nLe fait générateur est la date de SIGNATURE du document actant la compensation entre les parties (depuis LF 2017).",
+        "source": "Note Circulaire 717 - Art 95",
+        "type": "doctrine",
+        "tags": [
+            "chèque",
+            "effet de commerce",
+            "acompte",
+            "arrhes",
+            "compensation financière",
+            "date valeur"
+        ]
+    },
+    {
+        "id": "Article 95 - Doctrine (Changement de Régime)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 95) - BASCULE ENTRE ENCAISSEMENT ET DÉBITS :\n\nCAS : PASSAGE DE L'ENCAISSEMENT AUX DÉBITS :\nRisque : Que des factures émises avant le changement (non encore payées) échappent à la taxe.\nOBLIGATION : Vous devez fournir une liste des clients débiteurs (factures en attente de paiement) et PAYER la TVA correspondante dans les 30 jours suivant l'option.\n\nCAS : RETOUR À L'ENCAISSEMENT :\nRisque : Payer deux fois (une fois à la facture, une fois à l'encaissement).\nSOLUTION : Fournir la liste des créances déjà taxées pour ne pas les redéclarer lors de leur encaissement futur.",
+        "source": "Note Circulaire 717 - Art 95",
+        "type": "doctrine",
+        "tags": [
+            "changement régime",
+            "double imposition",
+            "liste clients débiteurs",
+            "régularisation tva"
+        ]
+    },
+    {
+        "id": "Article 95 - Doctrine (Livraison à Soi-Même)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 95) - LIVRAISON À SOI-MÊME (LASM) :\n\nPRINCIPE :\nSi vous utilisez vos propres produits pour vos besoins (immobilisations ou stock), c'est taxable pour éviter une concurrence déloyale.\n\nCE QUI EST TAXABLE :\n- Biens meubles : Prélèvement de stock pour usage personnel ou immobilisation (ex: un fabricant de meubles qui équipe ses bureaux).\n- Biens immeubles : Construction d'un immeuble pour location ou usage propre. Fait générateur = achèvement des travaux ou permis d'habiter.\n\nCE QUI N'EST PAS TAXABLE (Exceptions) :\n- Consommations intermédiaires (ex: électricité produite par l'entreprise pour ses machines).\n- Réparation interne du matériel de l'entreprise.",
+        "source": "Note Circulaire 717 - Art 95",
+        "type": "doctrine",
+        "tags": [
+            "lasm",
+            "livraison à soi-même",
+            "immobilisation",
+            "stock",
+            "usage personnel"
+        ]
+    },
+    {
+        "id": "Article 96 - Loi (Base Imposable Générale)",
+        "content": "Article 96.- Détermination de la Base Imposable (Règle Générale).\n\nLE PRINCIPE :\nLa base imposable comprend TOUT ce que l'assujetti encaisse en contrepartie de l'opération.\n\nCOMPOSITION DE L'ASSIETTE :\n1. Le prix des marchandises, travaux ou services.\n2. Les frais accessoires facturés au client (transport, emballages, etc.).\n3. Les droits et taxes y afférents (douane, taxes parafiscales), à l'exclusion de la TVA elle-même.\n4. Les intérêts pour paiement à terme et produits financiers liés.\n\nDÉDUCTIONS AUTORISÉES :\nLes réductions de prix (rabais, remises, ristournes) sont déductibles de la base SI elles figurent sur la facture initiale ou font l'objet d'une facture d'avoir avec la TVA correspondante.",
+        "source": "CGI 2025 & NC 717 - Art 96",
+        "type": "loi",
+        "tags": [
+            "base imposable",
+            "assiette tva",
+            "frais accessoires",
+            "remise",
+            "rabais",
+            "intérêts"
+        ]
+    },
+    {
+        "id": "Article 96 - Doctrine (Frais de Transport)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 96) - TRAITEMENT DES FRAIS DE TRANSPORT :\n\nCAS 1 : VENTE « DÉPART » (Non Taxable dans la base vendeur) :\nConditions strictes :\n- La vente est conclue départ usine/magasin.\n- Le transport est une opération distincte à la charge de l'acheteur.\n- Si le vendeur avance les frais, il doit facturer le transport au centime près (débours) sans marge.\n\nCAS 2 : VENTE « FRANCO » (Taxable) :\nLe vendeur livre la marchandise chez le client. Les frais de transport (qu'ils soient inclus dans le prix ou facturés à part) font partie intégrante du prix de vente.\n\nCONSÉQUENCE :\nDans une vente Franco, le transport suit le régime fiscal de la marchandise vendue (taux de la marchandise).",
+        "source": "Note Circulaire 717 - Art 96",
+        "type": "doctrine",
+        "tags": [
+            "transport",
+            "vente départ",
+            "vente franco",
+            "refacturation",
+            "frais accessoires"
+        ]
+    },
+    {
+        "id": "Article 96 - Loi (Entreprises Dépendantes)",
+        "content": "Article 96-1°.- Règle de valorisation entre entreprises liées.\n\nLE RISQUE IDENTIFIÉ :\nQu'une entreprise assujettie vende à prix cassé à une filiale non assujettie (ou exonérée) pour réduire artificiellement la TVA collectée.\n\nLA RÈGLE (Redressement de la Base) :\nSi une entreprise vend à une entreprise dépendante (liens de capital ou de direction), la TVA est calculée non pas sur le prix de vente facturé, mais sur le PRIX DE VENTE PRATIQUÉ PAR L'ACHETEUR (la filiale) au consommateur final.\n\nCONDITION D'APPLICATION :\nCette règle s'applique si l'entreprise acheteuse n'est pas assujettie ou est exonérée. Si les deux sont assujetties normalement, la règle ne s'applique pas (neutralité de la TVA).",
+        "source": "CGI 2025 & NC 717 - Art 96",
+        "type": "loi",
+        "tags": [
+            "entreprises dépendantes",
+            "transfer pricing",
+            "fraude tva",
+            "filiale",
+            "base majorée"
+        ]
+    },
+    {
+        "id": "Article 96 - Loi (Promotion Immobilière)",
+        "content": "Article 96.- Base Imposable des Promoteurs Immobiliers.\n\nIMMEUBLES DESTINÉS À LA VENTE :\nBase Imposable = Prix de cession - (Prix du terrain + Frais d'acquisition du terrain).\nNote : La valeur du terrain doit être actualisée selon les coefficients de réévaluation (Art 65-II CGI).\n\nIMMEUBLES DESTINÉS À LA LOCATION (ou usage propre) :\nBase Imposable = Coût de revient complet de la construction (LASM).\n\nRÉGULARISATION (Le Piège des 4 ans) :\nSi un immeuble construit pour la location est vendu avant la 4ème année suivant l'achèvement, la base doit être réajustée en fonction du prix de cession (si supérieur au coût de revient).",
+        "source": "CGI 2025 & NC 717 - Art 96",
+        "type": "loi",
+        "tags": [
+            "promotion immobilière",
+            "terrain",
+            "actualisation",
+            "lasm",
+            "coût de revient",
+            "vente immeuble"
+        ]
+    },
+    {
+        "id": "Article 96 - Doctrine (Agences de Voyages)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 96) - AGENCES DE VOYAGES :\n\nRÉGIME DE LA MARGE :\nLes opérations réalisées par les agences de voyages sont soumises à la TVA sur la MARGE.\nCalcul : Différence entre le prix total payé par le client et les sommes facturées à l'agence par les prestataires (transporteurs, hôteliers) qui exécutent matériellement les services.\n\nCAS MIXTE :\nSi l'agence réalise aussi des opérations d'intermédiation pure (billetterie simple), la base est constituée par le montant de la commission.",
+        "source": "Note Circulaire 717 (LF 2017) - Art 96",
+        "type": "doctrine",
+        "tags": [
+            "agence de voyage",
+            "marge",
+            "tourisme",
+            "intermédiation",
+            "commission"
+        ]
+    },
+    {
+        "id": "Article 96 - Doctrine (Intermédiaires & Locations)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 96) - CAS DIVERS :\n\n1. INTERMÉDIAIRES (Courtiers, Commissionnaires) :\nBase Imposable = Montant brut des commissions, courtages ou honoraires.\n\n2. LOCATIONS PROFESSIONNELLES (Meublées ou Équipées) :\nBase Imposable = Montant brut du loyer + charges mises au compte du locataire.\nSont taxables : Les locaux meublés, les locaux nus dans les Malls/Centres Commerciaux, et les locaux équipés pour usage pro.",
+        "source": "Note Circulaire 717 - Art 96",
+        "type": "doctrine",
+        "tags": [
+            "intermédiaire",
+            "commission",
+            "location professionnelle",
+            "mall",
+            "loyer"
+        ]
+    },
+    
+    {
+        "id": "Article 99 - Loi (Taux Normal 20%)",
+        "content": "Article 99.- Le Taux Normal de la TVA.\n\nLE TAUX STANDARD :\nLe taux normal de la taxe est fixé à 20%. Il s'applique par défaut à toutes les opérations non spécifiquement listées aux taux réduits ou exonérées.\n\nMESURE ANTI-ÉVASION (Matériel Agricole détourné) :\nLe matériel agricole est normalement favorisé, mais s'il est susceptible d'un usage mixte (BTP, Industrie), il passe à 20% pour éviter la fraude.\nSont taxés à 20% depuis 2020 :\n- Abris-serres.\n- Moteurs à combustion interne stationnaire, pompes immergées.\n- Scarificateurs et tarières.",
+        "source": "CGI 2025 & NC 717 - Art 99",
+        "type": "loi",
+        "tags": [
+            "taux normal",
+            "20%",
+            "matériel agricole",
+            "fraude fiscale",
+            "usage mixte"
+        ]
+    },
+    {
+        "id": "Article 99 - Loi (Réforme Hausse vers 20%)",
+        "content": "Article 99.- Alignement Progressif sur le Taux Normal (Objectif Neutralité).\n\nPRINCIPE DE LA RÉFORME 2024 :\nCertains secteurs voient leur taux augmenter progressivement pour atteindre 20% en 2026.\n\n1. TRANSPORT (Voyageurs et Marchandises - Hors Urbain) :\nAncien taux : 14%. Nouveau calendrier :\n- 2024 : 16%\n- 2025 : 18%\n- 2026 : 20%.\n\n2. ÉNERGIE ÉLECTRIQUE (Classique) :\nAncien taux : 14%. Nouveau calendrier :\n- 2024 : 16%\n- 2025 : 18%\n- 2026 : 20%.\n\n3. LOCATION DE COMPTEUR ÉLECTRIQUE :\nAncien taux : 7%. Nouveau calendrier :\n- 2024 : 11%\n- 2025 : 15%\n- 2026 : 20%.",
+        "source": "CGI 2025 & NC 717 (LF 2024) - Art 99",
+        "type": "loi",
+        "tags": [
+            "réforme tva 2024",
+            "hausse taux",
+            "électricité",
+            "transport routier",
+            "neutralité fiscale"
+        ]
+    },
+    {
+        "id": "Article 99 - Loi (Taux Réduit 10% - Conso & Tourisme)",
+        "content": "Article 99.- Taux Réduit de 10% (Avec droit à déduction).\n\nSECTEUR HÔTELLERIE & RESTAURATION :\nSont taxés à 10% :\n- Hébergement (Hôtels, Riads, Campings).\n- Restauration sur place.\n- Cafés (Exploitants de cafés inclus depuis 2020).\n\nPRODUITS ALIMENTAIRES DE BASE :\n- Huiles fluides alimentaires (Sauf huile de palme qui reste à 20%).\n- Sel de cuisine, Riz usiné, Pâtes alimentaires.\n- Sucre raffiné : Alignement progressif vers 10% (8% en 2024, 9% en 2025, 10% en 2026).\n\nCULTURE & ARTS :\n- Œuvres d'art (ventes par artistes ou négociants).\n- Billets d'entrée : Musées, Cinéma, Théâtre.",
+        "source": "CGI 2025 & NC 717 - Art 99",
+        "type": "loi",
+        "tags": [
+            "taux 10%",
+            "hôtellerie",
+            "restauration",
+            "cafés",
+            "huiles alimentaires",
+            "sucre",
+            "art",
+            "culture"
+        ]
+    },
+    {
+        "id": "Article 99 - Loi (Finance & Assurance)",
+        "content": "Article 99.- Taux Réduit de 10% (Secteur Financier).\n\nOPÉRATIONS BANCAIRES :\n- Opérations de banque, de crédit et commissions de change : 10%.\n- Crédit Logement Social : 10%.\n\nFINANCE PARTICIPATIVE (Banques Islamiques) :\n- Mourabaha, Salam, Istisna'a : 10% sur la marge.\n- Ijara Mountahia Bitamlik (Habitation personnelle) : 10%.\n\nASSURANCE (Courtiers & Démarcheurs) :\nRéduction progressive du taux (Sans droit à déduction) :\n- 2024 : 12%\n- 2025 : 10%.",
+        "source": "CGI 2025 & NC 717 - Art 99",
+        "type": "loi",
+        "tags": [
+            "banque",
+            "finance participative",
+            "mourabaha",
+            "assurance",
+            "taux 10%",
+            "crédit"
+        ]
+    },
+    {
+        "id": "Article 99 - Loi (Réforme Baisse vers 10%)",
+        "content": "Article 99.- Alignement Progressif à la Baisse vers 10%.\n\nÉNERGIE RENOUVELABLE :\n- Panneaux photovoltaïques et chauffe-eaux solaires : 10%.\n- Électricité verte (produite à partir d'énergies renouvelables) : Baisse progressive vers 10% (12% en 2024, 10% en 2025).\n\nTRANSPORT URBAIN :\nLe transport urbain (Bus, Tram, Taxis) baisse progressivement de 14% vers 10% :\n- 2024 : 13%\n- 2025 : 12%\n- 2026 : 10%.\n\nVOITURE ÉCONOMIQUE :\nLa voiture économique passe de 7% à 10% en 2024.",
+        "source": "CGI 2025 & NC 717 (LF 2024) - Art 99",
+        "type": "loi",
+        "tags": [
+            "énergie renouvelable",
+            "panneaux solaires",
+            "transport urbain",
+            "baisse taux",
+            "voiture économique"
+        ]
+    },
+    {
+        "id": "Article 99 - Loi (Secteurs Spécifiques 10%)",
+        "content": "Article 99.- Autres secteurs au taux de 10%.\n\nAGRICULTURE & PÊCHE :\n- Aliments du bétail et animaux de basse-cour (simples et composés).\n- Matériel agricole spécifique (liste limitative : moissonneuses, tracteurs exclusifs, etc.).\n- Engins et filets de pêche pour professionnels de la pêche maritime.\n\nBOIS & EAU :\n- Bois en grumes, écorcés, liège, charbon de bois.\n- Eau destinée aux réseaux de distribution publique et assainissement (Passage de 7% à 10% en 2024 pour unifier les taux).",
+        "source": "CGI 2025 & NC 717 - Art 99",
+        "type": "loi",
+        "tags": [
+            "agriculture",
+            "pêche",
+            "bois",
+            "eau potable",
+            "assainissement",
+            "aliments bétail"
+        ]
+    },
+
+    {
+        "id": "Article 101 - Loi (Principe & Naissance du Droit)",
+        "content": "Article 101.- Le Fait Générateur du Droit à Déduction.\n\nLE PRINCIPE :\nLa TVA qui a grevé les éléments du prix d'une opération imposable est déductible de la TVA applicables à cette opération. C'est le mécanisme des « paiements fractionnés ».\n\nNAISSANCE DU DROIT (Le Paiement) :\nLe droit à déduction prend naissance dans le mois du PAIEMENT TOTAL OU PARTIEL des factures, mémoires ou de l'établissement des quittances en douane.\n\nSUPPRESSION DU DÉCALAGE (Règle Actuelle) :\nDepuis le 1er janvier 2014, la règle du « décalage d'un mois » est supprimée. La déduction est immédiate : Payé en Janvier = Déductible en Janvier.",
+        "source": "CGI 2025 & NC 717 - Art 101",
+        "type": "loi",
+        "tags": [
+            "droit à déduction",
+            "paiement",
+            "suppression décalage",
+            "fait générateur",
+            "trésorerie"
+        ]
+    },
+    {
+        "id": "Article 101 - Loi (Délai de Forclusion)",
+        "content": "Article 101.- Délai limite pour déduire (Le Piège).\n\nLA RÈGLE DU COUPERET (1 An) :\nLe droit à déduction doit s'exercer dans un délai n'excédant pas UNE ANNÉE à compter du mois ou du trimestre de sa naissance (date de paiement).\n\nRISQUE MAJEUR :\nPassé ce délai d'un an, la TVA payée est définitivement perdue (forclusion). Vous ne pouvez plus la récupérer, même si la dépense était justifiée.\n\nOBJECTIF :\nCette mesure vise à empêcher les contribuables de présenter des factures anciennes (jusqu'à 4 ans auparavant) lors d'un contrôle fiscal pour justifier des déductions tardives.",
+        "source": "CGI 2025 & NC 717 (LF 2017/2024) - Art 101",
+        "type": "loi",
+        "tags": [
+            "forclusion",
+            "délai un an",
+            "prescription",
+            "perte tva",
+            "risque fiscal"
+        ]
+    },
+    {
+        "id": "Article 101 - Doctrine (Conditions de Forme)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 101) - FORMALISME OBLIGATOIRE :\n\nPOUR ÊTRE DÉDUCTIBLE, LA TVA DOIT FIGURER SUR :\n1. ACHATS LOCAUX : Une facture régulière comportant :\n- Le numéro d'identification fiscale du fournisseur.\n- L'identifiant Commun de l'Entreprise (ICE) - (Implicite).\n- Le nom et l'adresse du client.\n- Les modalités de paiement précises (références chèque/effet).\n- Le numéro de Taxe Professionnelle.\n\n2. IMPORTATIONS : La quittance en douane originale délivrée au nom de l'importateur.\n\nINTERDICTION :\nPas de déduction sur les simples bons de livraison ou les factures non conformes (ex: manque ID Fiscal).",
+        "source": "Note Circulaire 717 - Art 101",
+        "type": "doctrine",
+        "tags": [
+            "formalisme facture",
+            "mentions obligatoires",
+            "quittance douane",
+            "rejet déduction",
+            "identification fiscale"
+        ]
+    },
+    {
+        "id": "Article 101 - Doctrine (Globalité & Report)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 101) - MÉCANISME DE GESTION :\n\nIMPUTATION GLOBALE :\nL'assujetti ne calcule pas la TVA opération par opération. Il fait la somme de toute la TVA collectée (Dette) et soustrait la somme de toute la TVA déductible (Créance) sur la période.\n\nCRÉDIT DE TVA (Report) :\nSi la TVA déductible est supérieure à la TVA collectée, le surplus constitue un « Crédit de TVA ». Ce crédit n'est pas remboursé (sauf cas export/investissement), il est REPORTABLE sans limitation de durée sur les périodes suivantes jusqu'à épuisement.",
+        "source": "Note Circulaire 717 - Art 101",
+        "type": "doctrine",
+        "tags": [
+            "crédit tva",
+            "report de crédit",
+            "imputation globale",
+            "calcul tva"
+        ]
+    },
+    
+    {
+        "id": "Article 102 - Loi (Obligation de Conservation 60 mois)",
+        "content": "Article 102.- Régularisation pour défaut de conservation des biens d'investissement (Réforme LF 2024).\n\nLE PRINCIPE (Retour en arrière) :\nLa Loi de Finances 2024 a réinstauré l'obligation de conserver les biens d'investissement (meubles) pendant 60 MOIS (5 ans) dans un compte d'immobilisation.\n\nLE RISQUE :\nSi vous cédez le bien, changez son affectation (vers une activité exonérée) ou cessez votre activité avant la fin de ce délai de 5 ans, vous devez REMBOURSER une partie de la TVA initialement déduite.\n\nCHAMP D'APPLICATION :\nCette règle s'applique aux biens acquis, créés ou importés à compter du 1er janvier 2024.",
+        "source": "CGI 2025 & NC 717 (LF 2024) - Art 102",
+        "type": "loi",
+        "tags": [
+            "biens amortissables",
+            "délai conservation",
+            "60 mois",
+            "régularisation tva",
+            "immobilisation"
+        ]
+    },
+    {
+        "id": "Article 102 - Doctrine (Calcul de la Régularisation)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 102) - CALCUL DU REVERSEMENT :\n\nFORMULE DE CALCUL :\nMontant à reverser = TVA initialement déduite x (Nombre de mois restants / 60).\n\nPRÉCISIONS :\n- Tout mois commencé est dû (le mois de cession compte comme un mois entier).\n- Le montant reversé n'est PAS imputable sur le crédit de TVA (c'est un décaissement sec).\n\nRECUPERATION PAR L'ACHETEUR :\nSi le bien est vendu comme 'bien d'occasion' taxable, le vendeur peut récupérer la TVA qu'il a reversée lors de la régularisation, dans la limite de la TVA facturée sur la vente d'occasion.",
+        "source": "Note Circulaire 717 - Art 102",
+        "type": "doctrine",
+        "tags": [
+            "calcul tva",
+            "reversement",
+            "prorata temporis",
+            "bien d'occasion",
+            "cession"
+        ]
+    },
+    {
+        "id": "Article 102 - Loi (Exclusions & Neutralité)",
+        "content": "Article 102.- Exceptions à la régularisation.\n\nNEUTRALITÉ ÉNERGÉTIQUE :\nLes transferts d'actifs de l'ONEE vers MASEN (Énergies Renouvelables) ne déclenchent pas de régularisation (Neutralité fiscale).\n\nTITRISATION :\nLes cessions temporaires d'immeubles dans le cadre d'opérations de titrisation (transfert vers un FPCT) sont exclues de la régularisation des déductions, car il s'agit d'une opération de financement et non d'une vente définitive.\n\nCRÉDIT-BAIL (Leasing) :\nLes cessions effectuées par les sociétés de leasing (ou Ijara Mountahia Bitamlik) dans le cadre de leurs contrats ne déclenchent pas cette régularisation spécifique.",
+        "source": "CGI 2025 & NC 717 (LF 2021/2022) - Art 102",
+        "type": "loi",
+        "tags": [
+            "titrisation",
+            "masen",
+            "énergie renouvelable",
+            "leasing",
+            "neutralité fiscale"
+        ]
+    },
+    {
+        "id": "Article 103 - Loi (Principe & Bénéficiaires)",
+        "content": "Article 103.- Le Droit au Remboursement (L'Exception).\n\nPRINCIPE :\nLa règle générale est le REPORT de crédit. Le REMBOURSEMENT (récupération de cash) est une exception limitative réservée à certains cas.\n\nCAS ÉLIGIBLES :\n1. Opérations exonérées ou en suspension (Exportations Art 92 et 94).\n2. Cessation d'activité taxable (Remboursement du stock de crédit).\n3. Biens d'investissement (Acquis localement ou importés).\n4. Entreprises de Crédit-bail (Leasing).\n5. Entreprises de dessalement d'eau de mer (LF 2018).\n6. Crédit de taxe né de la Retenue à la Source (LF 2024).",
+        "source": "CGI 2025 & NC 717 - Art 103",
+        "type": "loi",
+        "tags": [
+            "remboursement tva",
+            "exportateur",
+            "cessation activité",
+            "investissement",
+            "leasing",
+            "cash flow"
+        ]
+    },
+    {
+        "id": "Article 103 - Doctrine (Plafond & Limites)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 103) - LE PLAFOND DU REMBOURSEMENT :\n\nRÈGLE DU BUTOIR (Plafond Fictif) :\nLe remboursement est limité au montant de la TVA qui aurait été collectée si l'opération était taxable.\nCalcul : Chiffre d'Affaires Export x Taux de TVA.\n\nAJUSTEMENT :\nCe plafond est diminué des montants d'achats effectués en suspension de taxe (fictivement taxés).\n\nCONSÉQUENCE :\nSi la TVA demandée dépasse ce plafond théorique, le surplus n'est pas remboursé immédiatement mais reste reportable.",
+        "source": "Note Circulaire 717 - Art 103",
+        "type": "doctrine",
+        "tags": [
+            "plafond remboursement",
+            "butoir",
+            "calcul tva",
+            "limite remboursement",
+            "tva fictive"
+        ]
+    },
+    {
+        "id": "Article 103 - Doctrine (Procédure & Forclusion)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 103) - DÉLAIS ET PIÈGES :\n\nLA DEMANDE :\nElle est trimestrielle. C'est une faculté (optionnelle), pas une obligation.\n\nDÉLAI DE FORCLUSION (Le Piège) :\nLa demande doit être déposée dans un délai n'excédant pas UNE ANNÉE suivant le trimestre concerné.\nExemple : Pour la TVA du 1er trimestre N, demande limite au 31 mars N+1.\n\nSANCTION :\nPassé ce délai, le droit au remboursement est perdu (mais le crédit peut parfois rester reportable selon les cas).",
+        "source": "Note Circulaire 717 - Art 103",
+        "type": "doctrine",
+        "tags": [
+            "forclusion",
+            "délai demande",
+            "procédure remboursement",
+            "trimestre",
+            "prescription"
+        ]
+    },
+    {
+        "id": "Article 103 - Loi (Investissement & Habitat Social)",
+        "content": "Article 103.- Cas Spécifiques (Investissement et Social).\n\nBIENS D'INVESTISSEMENT :\nRemboursement de la TVA payée sur les biens d'équipement acquis dans un délai de 24 MOIS à compter du début d'activité.\n\nLOGEMENT SOCIAL (Faible Valeur) :\nLes promoteurs réalisant des logements à faible valeur (50-60 m², prix max 140.000 DH) bénéficient du remboursement de la TVA sur leurs coûts de construction.\nCondition : Dépot de la demande dans l'année suivant la date du permis d'habiter.",
+        "source": "CGI 2025 & NC 717 (Art 247-XII) - Art 103",
+        "type": "loi",
+        "tags": [
+            "investissement",
+            "logement social",
+            "faible valeur immobilière",
+            "permis d'habiter",
+            "biens d'équipement"
+        ]
+    },
+
+    {
+        "id": "Article 103 bis - Loi (Remboursement Investissement)",
+        "content": "Article 103 bis.- Généralisation du remboursement sur les biens d'équipement.\n\nLE PRINCIPE :\nDepuis le 1er janvier 2016, la TVA grevant les biens d'équipement, matériel et outillages acquis (import ou local) ouvre droit au REMBOURSEMENT (et non plus seulement au report).\n\nBIENS EXCLUS (Pas de remboursement) :\n1. Matériel et mobilier de bureau.\n2. Véhicules de transport de personnes (sauf si utilisés pour le transport public ou le transport collectif du personnel).\n3. Biens acquis par les établissements et entreprises publics.",
+        "source": "CGI 2025 & NC 726 (LF 2016) - Art 103 bis",
+        "type": "loi",
+        "tags": [
+            "remboursement tva",
+            "investissement",
+            "biens d'équipement",
+            "exclusion",
+            "mobilier bureau"
+        ]
+    },
+    {
+        "id": "Article 103 bis - Doctrine (Procédure & Forclusion)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 103 bis) - DÉLAIS ET PROCÉDURE :\n\nLE TIMING (La fenêtre de tir) :\nLa demande doit être déposée dans le mois qui suit le trimestre où le crédit de taxe est apparu.\nExemple : Crédit né au 1er trimestre -> Demande en Avril.\n\nFORCLUSION (Le Piège) :\nPassé ce délai, la demande de remboursement est rejetée (forclose). Le crédit n'est pas perdu, mais il redevient seulement IMPUTABLE (reportable).\n\nOBLIGATION COMPTABLE :\nLe contribuable DOIT annuler le crédit de TVA demandé en remboursement sur sa déclaration de chiffre d'affaires (pour éviter de l'utiliser deux fois).",
+        "source": "Note Circulaire 726 - Art 103 bis",
+        "type": "doctrine",
+        "tags": [
+            "forclusion",
+            "procédure remboursement",
+            "délai demande",
+            "annulation crédit",
+            "trimestre"
+        ]
+    },
+    {
+        "id": "Article 103 bis - Doctrine (Liquidation & Rejet)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 103 bis) - LIQUIDATION ET RECTIFICATION :\n\nDÉLAI DE LIQUIDATION :\nL'administration a un délai de 30 JOURS pour liquider le dossier à compter du dépôt.\n\nGESTION DES REJETS :\nSi l'inspecteur rejette certaines factures (anomalies), le contribuable a un délai de rattrapage.\nDélai : 1 mois suivant le trimestre de la notification du rejet pour déposer un dossier rectificatif. Passé ce délai, c'est irrecevable.",
+        "source": "Note Circulaire 726 - Art 103 bis",
+        "type": "doctrine",
+        "tags": [
+            "délai 30 jours",
+            "rejet facture",
+            "rectification",
+            "contrôle fiscal"
+        ]
+    },
+    {
+        "id": "Article 103 bis - Doctrine (Cas de la LASM)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 103 bis) - LIVRAISON À SOI-MÊME D'INVESTISSEMENT :\n\nPRINCIPE :\nLa LASM d'immobilisation est généralement neutre (TVA due = TVA déductible) et ne génère pas de crédit remboursable.\n\nEXCEPTION (Immobilisations en cours) :\nSi l'entreprise fait construire une immobilisation par des tiers (comptabilisée en 'immobilisations en cours'), la TVA payée aux fournisseurs sur ces travaux est éligible au remboursement trimestriel.",
+        "source": "Note Circulaire 726 - Art 103 bis",
+        "type": "doctrine",
+        "tags": [
+            "lasm",
+            "livraison à soi-même",
+            "immobilisation en cours",
+            "neutralité"
+        ]
+    },
+    {
+        "id": "Article 104 - Loi (Le Prorata de Déduction)",
+        "content": "Article 104.- Règle du Prorata (Déduction Partielle).\n\nPRINCIPE :\nSi une entreprise exerce simultanément une activité taxable (ou exonérée avec droit à déduction) et une activité exonérée SANS droit à déduction (ou hors champ), elle ne peut pas déduire 100% de la TVA sur ses frais généraux.\n\nLE PRORATA :\nLa déduction est limitée à un pourcentage (le Prorata) calculé annuellement. Ce taux s'applique à la TVA grevant les biens et services communs aux deux activités (frais généraux, électricité, honoraires).\n\nCALCUL DU PRORATA :\n- Numérateur : Chiffre d'affaires Taxable + Export + Suspension + Exonéré avec droit à déduction.\n- Dénominateur : Numérateur + Chiffre d'affaires Exonéré SANS droit à déduction + Hors Champ.\n\nAPPLICATION :\nLe prorata provisoire est calculé sur les données de l'année N-1. Il est régularisé définitivement avant le 1er avril de l'année suivante.",
+        "source": "CGI 2025 & NC 717 - Art 104",
+        "type": "loi",
+        "tags": [
+            "prorata",
+            "déduction partielle",
+            "activité mixte",
+            "calcul tva",
+            "frais généraux"
+        ]
+    },
+    {
+        "id": "Article 104 - Loi (Régularisation Biens Investissement - 60 Mois)",
+        "content": "Article 104.- Régularisation des Biens d'Investissement (Réforme 2024).\n\nLA RÈGLE DES 60 MOIS :\nPour les biens meubles acquis à partir du 1er janvier 2024, la période de régularisation est fixée à 60 MOIS (au lieu de 5 ans).\n\nCAS DE RÉGULARISATION (Reversement) :\nSi le bien cesse d'être utilisé pour une activité taxable (vente, cessation, changement d'affectation) avant l'expiration des 60 mois, l'entreprise doit reverser une fraction de la TVA initialement déduite.\n\nCALCUL DU REVERSEMENT :\nMontant à reverser = TVA Déduite x (Nombre de mois restants / 60).\nNote : Le mois de la cession compte comme un mois entier dû.",
+        "source": "CGI 2025 & NC 717 (LF 2024) - Art 104",
+        "type": "loi",
+        "tags": [
+            "régularisation tva",
+            "biens d'investissement",
+            "60 mois",
+            "reversement",
+            "cession actif"
+        ]
+    },
+    {
+        "id": "Article 104 - Loi (Régularisation pour Cessation)",
+        "content": "Article 104.- Régularisation pour Cessation d'Activité.\n\nLE PRINCIPE :\nEn cas de cessation d'activité taxable (dissolution, faillite, ou bascule vers une activité totalement exonérée), l'entreprise doit reverser la TVA sur les actifs qu'elle conserve.\n\n1. SUR LES STOCKS :\nReversement intégral de la TVA ayant grevé les stocks de marchandises et matières premières détenus au jour de la cessation.\n\n2. SUR LES IMMOBILISATIONS :\nReversement de la TVA selon la règle des 60 mois (pour les biens meubles) ou des 10 années (pour les immeubles) pour la période restant à courir.",
+        "source": "CGI 2025 & NC 717 - Art 104",
+        "type": "loi",
+        "tags": [
+            "cessation activité",
+            "reversement stock",
+            "dissolution",
+            "faillite",
+            "régularisation globale"
+        ]
+    },
+    {
+        "id": "Article 104 - Doctrine (Variations du Prorata)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 104) - VARIATION DU PRORATA DANS LE TEMPS :\n\nOBLIGATION DE SUIVI (5 Ans) :\nL'entreprise doit surveiller son prorata pendant 5 ans suivant l'acquisition d'un bien d'équipement.\n\nRÈGLE DE VARIATION (+/- 5 points) :\n- Si le prorata de l'année N varie de plus de 5 points par rapport au prorata initial (année d'achat), une régularisation est obligatoire.\n- Si Variation > 5% (Hausse) : Déduction complémentaire (Gain).\n- Si Variation < 5% (Baisse) : Reversement partiel (Perte).\n\nCALCUL :\nRégularisation annuelle = (TVA d'achat / 5) x Différence de prorata.",
+        "source": "Note Circulaire 717 - Art 104",
+        "type": "doctrine",
+        "tags": [
+            "variation prorata",
+            "5 points",
+            "déduction complémentaire",
+            "reversement partiel",
+            "suivi prorata"
+        ]
+    },
+
+    
+    {
+        "id": "Article 105 - Loi (Marchés Clés en Main)",
+        "content": "Article 105.- Transfert du Droit à Déduction (Marchés Clés en Main).\n\nLE PROBLÈME :\nDans un marché « clés en main », le maître d'ouvrage (client) importe souvent le matériel à son nom pour bénéficier d'exonérations douanières, mais c'est l'entrepreneur qui l'utilise pour les travaux.\n\nLA SOLUTION (Transfert de Déduction) :\nL'entrepreneur qui réalise l'ouvrage est autorisé à DÉDUIRE la TVA payée en douane par le maître d'ouvrage.\n\nCONDITION :\nLe marché doit être stipulé « clés en main ». La TVA réglée en douane par le client ouvre droit à déduction chez l'entreprise réalisatrice.",
+        "source": "CGI 2025 & NC 717 - Art 105",
+        "type": "loi",
+        "tags": [
+            "clés en main",
+            "transfert déduction",
+            "importation",
+            "maître d'ouvrage",
+            "btp"
+        ]
+    },
+    {
+        "id": "Article 105 - Loi (Fusion et Restructuration)",
+        "content": "Article 105.- Continuité du Droit à Déduction (Fusion/Scission).\n\nPRINCIPE DE CONTINUITÉ :\nLors d'une fusion, scission ou transformation de la forme juridique d'une société, le Crédit de TVA existant n'est pas perdu.\n\nMÉCANISME :\nLe crédit de taxe est transféré de la société absorbée (ou scindée) vers la société absorbante (ou nouvelle). Il s'inscrit au bilan de la nouvelle entité pour sa valeur exacte figurant dans l'acte de transfert.",
+        "source": "CGI 2025 & NC 717 - Art 105",
+        "type": "loi",
+        "tags": [
+            "fusion",
+            "scission",
+            "transformation juridique",
+            "crédit tva",
+            "continuité fiscale",
+            "m&a"
+        ]
+    },
+    {
+        "id": "Article 105 - Loi (Énergies Renouvelables)",
+        "content": "Article 105.- Transfert d'actifs Énergétiques (ONEE/Masen).\n\nCONTEXTE :\nRestructuration du secteur énergétique (Loi 38-16).\n\nLA RÈGLE :\nLes opérations de transfert d'installations d'énergies renouvelables (par l'ONEE ou autres établissements publics) vers les sociétés dédiées bénéficient du transfert du droit à déduction.\nLe montant de TVA inscrit au bilan de l'établissement public est transféré au bilan de la société bénéficiaire.",
+        "source": "CGI 2025 & NC 717 (LF 2021) - Art 105",
+        "type": "loi",
+        "tags": [
+            "énergies renouvelables",
+            "onee",
+            "masen",
+            "transfert actif",
+            "neutralité"
+        ]
+    },
+
+{
+        "id": "Article 106 - Loi (Exclusions Générales)",
+        "content": "Article 106.- Exclusions d'ordre général.\n\nPRINCIPE :\nN'ouvre PAS droit à déduction la TVA grevant les biens et services :\n1. Non utilisés pour les besoins de l'exploitation.\n2. Utilisés pour des opérations hors champ ou exonérées sans droit à déduction (Art 91).\n3. Utilisés pour les besoins personnels des dirigeants ou du personnel (Logements de fonction, frais médicaux personnels).\n\nEXCEPTION (Déductible) :\nLes dépenses sociales collectives sur le lieu de travail restent déductibles : Cantines, infirmeries, crèches, tenues de travail de protection.",
+        "source": "CGI 2025 & NC 717 - Art 106",
+        "type": "loi",
+        "tags": [
+            "exclusion tva",
+            "besoins personnels",
+            "logement fonction",
+            "cantine",
+            "exploitation"
+        ]
+    },
+    {
+        "id": "Article 106 - Loi (Véhicules de Tourisme)",
+        "content": "Article 106.- Exclusion des Véhicules de Tourisme.\n\nLA RÈGLE :\nLa TVA n'est JAMAIS déductible sur les véhicules de transport de personnes (voitures de tourisme, motos, hélicoptères, bateaux de plaisance), même s'ils sont utilisés à 100% pour le travail.\n\nSont également exclus :\n- Les frais d'entretien, de réparation et les pièces détachées de ces véhicules.\n- La location de voitures de tourisme.\n\nEXCEPTIONS (Déductibles) :\n1. Véhicules utilitaires (Camions, fourgonnettes 2 places, pick-up).\n2. Véhicules de transport public (Taxis, Autocars).\n3. Véhicules de transport collectif du personnel (Estafettes).",
+        "source": "CGI 2025 & NC 717 - Art 106",
+        "type": "loi",
+        "tags": [
+            "véhicule tourisme",
+            "voiture",
+            "transport personnel",
+            "entretien véhicule",
+            "location voiture"
+        ]
+    },
+    {
+        "id": "Article 106 - Loi (Frais de Mission & Réception)",
+        "content": "Article 106.- Exclusion des Frais de Mission et Réception.\n\nLE PRINCIPE :\nLa TVA n'est pas déductible sur les frais liés aux déplacements et à la représentation, même justifiés par l'activité.\n\nDÉPENSES VISÉES (TVA Perdue) :\n1. Hébergement (Hôtels).\n2. Restauration (Repas d'affaires, restaurants).\n3. Frais de réception et de représentation.\n4. Cadeaux offerts aux clients (sauf objets publicitaires de très faible valeur).\n\nNOTE :\nCette exclusion s'applique au dirigeant comme aux salariés en mission.",
+        "source": "CGI 2025 & NC 717 - Art 106",
+        "type": "loi",
+        "tags": [
+            "frais de mission",
+            "restauration",
+            "hôtel",
+            "réception",
+            "cadeaux"
+        ]
+    },
+    {
+        "id": "Article 106 - Loi (Produits Pétroliers)",
+        "content": "Article 106.- Exclusion des Carburants.\n\nPRINCIPE :\nLes produits pétroliers (Essence, Gasoil) ne sont pas déductibles.\n\nEXCEPTIONS STRICTES (Gasoil Déductible) :\nLa déduction du GASOIL est autorisée uniquement pour :\n1. Les véhicules de transport collectif routier (Voyageurs/Marchandises).\n2. Les véhicules de transport de marchandises utilisés par l'assujetti pour ses propres besoins (Camions, utilitaires).\n3. Le gasoil utilisé comme combustible ou agent de fabrication (Usines).\n\nATTENTION :\nL'essence (Super/Sans Plomb) n'est JAMAIS déductible, quel que soit le véhicule.",
+        "source": "CGI 2025 & NC 717 - Art 106",
+        "type": "loi",
+        "tags": [
+            "gasoil",
+            "essence",
+            "carburant",
+            "transport routier",
+            "combustible"
+        ]
+    },
+    {
+        "id": "Article 106 - Loi (Plafond Paiement Espèces)",
+        "content": "Article 106.- Limitation de la déduction pour paiement en espèces.\n\nLA RÈGLE DU 5.000 / 50.000 :\nPour être déductible, toute facture ≥ 5.000 DH TTC doit être réglée par chèque, virement, effet ou moyen magnétique.\n\nSANCTION SI PAIEMENT EN ESPÈCES :\nSi vous payez en espèces, la TVA déductible est PLAFONNÉE :\n- Plafond par jour et par fournisseur : 5.000 DH TTC.\n- Plafond par mois et par fournisseur : 50.000 DH TTC.\n\nCALCUL :\nAu-delà de ces limites, la TVA grevant le surplus est définitivement perdue.",
+        "source": "CGI 2025 & NC 717 - Art 106",
+        "type": "loi",
+        "tags": [
+            "paiement espèces",
+            "plafond 5000",
+            "plafond 50000",
+            "limitation déduction",
+            "règlement"
+        ]
+    },
+    
+    {
+        "id": "Article 107 - Loi (Régimes de Déclaration)",
+        "content": "Article 107.- Modalités de déclaration (Le Cadre Général).\n\nOBLIGATION DÉCLARATIVE :\nLa TVA est due par toute personne réalisant des opérations dans le champ d'application (obligatoire ou par option).\n\nLES DEUX RÉGIMES :\nL'imposition s'effectue selon deux régimes exclusifs :\n1. Le régime de la déclaration MENSUELLE.\n2. Le régime de la déclaration TRIMESTRIELLE.\n\nPRINCIPE D'UNICITÉ :\nLes déclarations souscrites doivent englober L'ENSEMBLE des opérations réalisées par le contribuable (on ne fait pas une déclaration par activité, mais une déclaration unique par entreprise).",
+        "source": "CGI 2025 & NC 717 - Art 107",
+        "type": "loi",
+        "tags": [
+            "déclaration tva",
+            "régime mensuel",
+            "régime trimestriel",
+            "unicité déclaration",
+            "obligation fiscale"
+        ]
+    },
+
+    {
+        "id": "Article 108 - Loi (Régime Mensuel Obligatoire)",
+        "content": "Article 108.- Régime de la Déclaration Mensuelle Obligatoire.\n\nCIBLES CONCERNÉES :\n1. Les contribuables dont le chiffre d'affaires TAXABLE réalisé l'année précédente est supérieur ou égal à 1.000.000 DH (Un Million de Dirhams).\n2. Toute personne n'ayant pas d'établissement au Maroc (Non-résidents) effectuant des opérations imposables.\n\nIMPLICATION :\nDéclaration et paiement à effectuer avant la fin de chaque mois pour les opérations du mois précédent.",
+        "source": "CGI 2025 & NC 717 - Art 108",
+        "type": "loi",
+        "tags": [
+            "déclaration mensuelle",
+            "seuil 1 million",
+            "non résident",
+            "obligation déclarative"
+        ]
+    },
+    {
+        "id": "Article 108 - Loi (Régime Trimestriel)",
+        "content": "Article 108.- Régime de la Déclaration Trimestrielle.\n\nCIBLES CONCERNÉES :\n1. Les contribuables dont le chiffre d'affaires taxable de l'année précédente est INFÉRIEUR à 1.000.000 DH.\n2. Les exploitants d'établissements saisonniers, activités périodiques ou occasionnelles.\n3. Les NOUVEAUX contribuables (nouvelles créations) pour l'année civile en cours.\n\nIMPLICATION :\nDéclaration et paiement à effectuer avant la fin du mois suivant le trimestre (Avril, Juillet, Octobre, Janvier).",
+        "source": "CGI 2025 & NC 717 - Art 108",
+        "type": "loi",
+        "tags": [
+            "déclaration trimestrielle",
+            "nouveau contribuable",
+            "saisonnier",
+            "seuil ca"
+        ]
+    },
+    {
+        "id": "Article 108 - Loi (Option Mensuelle)",
+        "content": "Article 108.- Option pour le Régime Mensuel.\n\nPRINCIPE :\nLes contribuables éligibles au régime trimestriel peuvent choisir (opter) pour le régime mensuel (souvent pour récupérer des remboursements de TVA plus vite).\n\nPROCÉDURE :\n- Demande à déposer avant le 31 JANVIER.\n- L'option est valable pour toute l'année civile.\n- Renouvellement par tacite reconduction (automatique) sauf dénonciation avant le 31 Décembre.",
+        "source": "CGI 2025 & NC 717 - Art 108",
+        "type": "loi",
+        "tags": [
+            "option mensuelle",
+            "tacite reconduction",
+            "changement régime",
+            "délai option"
+        ]
+    },
+    {
+        "id": "Article 108 - Doctrine (Calcul du Seuil)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 108) - CALCUL DU SEUIL DE 1M DH :\n\nCE QUI COMPTE (CA Taxable) :\nLe seuil de 1.000.000 DH s'entend Hors Taxe et comprend uniquement les opérations TAXABLES.\n\nCE QUI EST EXCLU (Ne compte pas dans le seuil) :\n1. Les opérations hors champ d'application.\n2. Les opérations exonérées SANS droit à déduction (Art 91).\n3. Les opérations exonérées AVEC droit à déduction (Art 92 et 94 - Export et Suspension).\n\nNOTE IMPORTANTE :\nC'est le CA encaissé (si régime encaissement) ou facturé (si régime débit) de l'année N-1 qui détermine le régime de l'année N.",
+        "source": "Note Circulaire 717 - Art 108",
+        "type": "doctrine",
+        "tags": [
+            "calcul seuil",
+            "ca taxable",
+            "exonération",
+            "hors champ"
+        ]
+    },
+    {
+        "id": "Article 109 - Loi (Déclaration d'Existence)",
+        "content": "Article 109.- Déclaration d'existence (L'Acte de Naissance Fiscal).\n\nOBLIGATION D'IDENTIFICATION :\nTout assujetti à la TVA doit souscrire une déclaration d'existence pour se faire connaître de l'administration fiscale.\n\nLE DÉLAI IMPÉRATIF (30 Jours) :\nLa déclaration doit être déposée dans les 30 JOURS suivant :\n- La constitution (pour une société de droit marocain).\n- L'installation (pour une entreprise non-résidente).\n- Le début d'activité (pour une personne physique).\n\nPROCÉDURE :\n- Dépôt au service local des impôts (Siège ou principal établissement).\n- Formulaire modèle administration.\n- Résultat : Attribution du Numéro d'Identification Fiscale (IF) qui devra figurer sur toutes les factures.",
+        "source": "CGI 2025 & NC 717 - Art 109",
+        "type": "loi",
+        "tags": [
+            "déclaration existence",
+            "délai 30 jours",
+            "début activité",
+            "identification fiscale",
+            "création entreprise"
+        ]
+    },
+    
+    {
+        "id": "Article 110 - Loi (Délai Déclaration Mensuelle)",
+        "content": "Article 110.- Déclaration Mensuelle (Le Délai).\n\nLA RÈGLE D'OR (M+1) :\nLes contribuables soumis au régime mensuel doivent déclarer et payer la TVA avant l'expiration de CHAQUE MOIS.\n\nCONTENU :\nLa déclaration porte sur le chiffre d'affaires réalisé au cours du MOIS PRÉCÉDENT.\nExemple : Le CA de Janvier doit être déclaré et la TVA payée avant la fin du mois de Février.\n\nLIEU :\nDépôt et paiement auprès du receveur de l'administration fiscale (ou par télédéclaration).",
+        "source": "CGI 2025 & NC 717 - Art 110",
+        "type": "loi",
+        "tags": [
+            "déclaration mensuelle",
+            "délai paiement",
+            "mois précédent",
+            "m+1",
+            "obligation fiscale"
+        ]
+    },
+    {
+        "id": "Article 110 - Loi (Télédéclaration)",
+        "content": "Article 110.- Télédéclaration Obligatoire.\n\nPROCÉDÉ ÉLECTRONIQUE :\nPour les contribuables soumis à l'obligation de télédéclaration (Article 155), la déclaration doit être souscrite électroniquement avant l'expiration de chaque mois.\n\nAVANTAGE :\nCela évite le déplacement physique, mais le délai de paiement reste le même (fin du mois).",
+        "source": "CGI 2025 & NC 717 (LF 2010) - Art 110",
+        "type": "loi",
+        "tags": [
+            "télédéclaration",
+            "procédé électronique",
+            "simpl",
+            "dématérialisation"
+        ]
+    },
+
+    
+    {
+        "id": "Article 111 - Loi (Délai Déclaration Trimestrielle)",
+        "content": "Article 111.- Déclaration Trimestrielle (Le Calendrier).\n\nLA RÈGLE DES 4 ÉCHÉANCES :\nLes contribuables soumis au régime trimestriel doivent déclarer et payer la TVA avant l'expiration du PREMIER MOIS de chaque trimestre.\n\nLE CALENDRIER IMPÉRATIF :\n1. 1er Trimestre (Jan-Mar) : Déclaration avant le 30 AVRIL.\n2. 2ème Trimestre (Avr-Juin) : Déclaration avant le 31 JUILLET.\n3. 3ème Trimestre (Juil-Sept) : Déclaration avant le 31 OCTOBRE.\n4. 4ème Trimestre (Oct-Déc) : Déclaration avant le 31 JANVIER (année suivante).\n\nOBLIGATION :\nVersement simultané de la taxe lors du dépôt.",
+        "source": "CGI 2025 & NC 717 - Art 111",
+        "type": "loi",
+        "tags": [
+            "déclaration trimestrielle",
+            "calendrier fiscal",
+            "échéance avril",
+            "échéance juillet",
+            "échéance octobre",
+            "échéance janvier"
+        ]
+    },
+    {
+        "id": "Article 111 - Loi (Télédéclaration Trimestrielle)",
+        "content": "Article 111.- Télédéclaration (Trimestrielle).\n\nPRINCIPE :\nPour les contribuables soumis à l'obligation de télédéclaration (Article 155), la déclaration doit être souscrite électroniquement.\n\nATTENTION AU DÉLAI :\nLe passage à la télédéclaration NE CHANGE PAS la date limite (fin du premier mois du trimestre suivant).",
+        "source": "CGI 2025 & NC 717 - Art 111",
+        "type": "loi",
+        "tags": [
+            "télédéclaration",
+            "procédé électronique",
+            "simpl",
+            "dématérialisation"
+        ]
+    },
+
+     {
+        "id": "Article 112 - Loi (Contenu de la Déclaration)",
+        "content": "Article 112.- Contenu de la déclaration (La Check-list).\n\nMENTIONS OBLIGATOIRES :\nLa déclaration de chiffre d'affaires doit obligatoirement détailler :\n1. L'identité du contribuable.\n2. Le montant total des affaires réalisées.\n3. Le montant des affaires exonérées ou hors champ.\n4. Le chiffre d'affaires taxable ventilé par taux.\n5. Le montant de la TVA exigible.\n6. Le montant du crédit de la période précédente.\n7. Le montant de la déduction opérée.",
+        "source": "CGI 2025 & NC 717 - Art 112",
+        "type": "loi",
+        "tags": [
+            "contenu déclaration",
+            "mentions obligatoires",
+            "ventilation ca",
+            "crédit tva",
+            "formalisme"
+        ]
+    },
+    {
+        "id": "Article 112 - Loi (Unicité de Compte)",
+        "content": "Article 112.- Unicité de la Déclaration (Centralisation).\n\nPRINCIPE :\nL'imposition porte sur l'ensemble des affaires réalisées par l'assujetti. Les succursales, agences et établissements secondaires NE DÉCLARENT PAS séparément.\n\nCENTRALISATION :\nToutes les opérations doivent être regroupées et déclarées au lieu du SIÈGE SOCIAL ou du principal établissement. C'est le principe de l'unicité de compte.",
+        "source": "CGI 2025 & NC 717 - Art 112",
+        "type": "loi",
+        "tags": [
+            "unicité de compte",
+            "centralisation",
+            "siège social",
+            "succursale",
+            "déclaration unique"
+        ]
+    },
+    {
+        "id": "Article 112 - Doctrine (Relevé de Déduction & ICE)",
+        "content": "DOCTRINE ADMINISTRATIVE (Article 112) - LE RELEVÉ DE DÉDUCTION (Pièce Maîtresse) :\n\nOBLIGATION D'ANNEXE :\nLa déclaration doit être accompagnée d'un relevé détaillé des déductions (souvent fichier XML/EDI).\n\nCONTENU CRITIQUE :\nPour chaque facture déduite, le relevé doit indiquer :\n- Référence de la facture, date et nature du bien/service.\n- Montant HT et montant de la TVA.\n- Mode et références de paiement.\n- IDENTIFIANT FISCAL du fournisseur.\n- ICE (Identifiant Commun de l'Entreprise) du fournisseur (Obligatoire depuis 2017).\n\nSANCTION :\nL'absence de ces mentions (surtout l'ICE) entraîne le rejet du droit à déduction.",
+        "source": "Note Circulaire 717 (LF 2017) - Art 112",
+        "type": "doctrine",
+        "tags": [
+            "relevé de déduction",
+            "ice",
+            "identifiant fiscal",
+            "edi",
+            "rejet déduction"
+        ]
+    },
+    {
+        "id": "Article 113 - Loi (Déclaration du Prorata)",
+        "content": "Article 113.- Déclaration du Prorata (Le Rendez-vous de Mars).\n\nCIBLES CONCERNÉES (Activités Mixtes) :\nLes entreprises qui réalisent à la fois des opérations taxables (ou exonérées avec droit à déduction) ET des opérations exonérées SANS droit à déduction (ou hors champ).\nExemple : Banques, Assurances, Cliniques (partiellement), Enseignement.\n\nOBLIGATION & DÉLAI :\nDépôt d'une déclaration spécifique AVANT LE 1ER MARS de chaque année au service local des impôts.\n\nOBJET :\nCette déclaration sert à officialiser le prorata de déduction qui sera appliqué provisoirement pour l'année en cours (basé sur les chiffres de l'année N-1).",
+        "source": "CGI 2025 & NC 717 - Art 113",
+        "type": "loi",
+        "tags": [
+            "déclaration prorata",
+            "1er mars",
+            "activité mixte",
+            "délai",
+            "obligation déclarative"
+        ]
+    },
+    {
+        "id": "Article 113 - Loi (Contenu Déclaration Prorata)",
+        "content": "Article 113.- Contenu Détaillé de la Déclaration.\n\nLES ÉLÉMENTS REQUIS :\nLa déclaration doit mentionner :\n1. Le TAUX DU PRORATA de déduction applicable pour l'année en cours.\n2. Les éléments globaux (Numérateur et Dénominateur) ayant servi au calcul.\n\nL'ÉTAT DES IMMOBILISATIONS (Surveillance) :\nLa déclaration doit inclure la liste des biens d'investissement acquis l'année précédente avec :\n- Le prix d'achat ou de revient TTC.\n- Le montant de la TVA correspondante.\nCeci permet à l'administration de suivre les futures régularisations (règle des 5 ans / 60 mois).",
+        "source": "CGI 2025 & NC 717 - Art 113",
+        "type": "loi",
+        "tags": [
+            "contenu déclaration",
+            "calcul prorata",
+            "immobilisation",
+            "suivi investissement",
+            "régularisation"
+        ]
+    },
+
+{
+        "id": "Article 113 bis - Loi (TVA Non Apparente)",
+        "content": "Article 113 bis.- Déclaration du Pourcentage de Récupération (Agroalimentaire).\n\nCIBLES (Secteurs Sensibles) :\nEntreprises opérant dans les secteurs agroalimentaires et laitiers (dérivés du lait) qui pratiquent la déduction de la TVA dite « non apparente » (sur achats agricoles non taxés).\n\nL'OBLIGATION DE TRANSPARENCE :\nDépôt d'une déclaration annuelle détaillant les éléments du calcul du pourcentage de récupération utilisé.\n\nDEADLINE :\nAvant l'expiration des 2 MOIS suivant la clôture de l'exercice (ex: avant le 28/29 Février pour une clôture au 31/12).\n\nSANCTION FATALE :\nLe défaut de dépôt entraîne la PERTE du droit à déduction de la TVA non apparente pour l'exercice concerné.",
+        "source": "CGI 2025 & NC 728 (LF 2018) - Art 113 bis",
+        "type": "loi",
+        "tags": [
+            "tva non apparente",
+            "agroalimentaire",
+            "lait",
+            "pourcentage récupération",
+            "perte déduction"
+        ]
+    },
+
+    
+    {
+        "id": "Article 114 - Loi (Cessation et Cession)",
+        "content": "Article 114.- Déclaration de Cessation ou Cession d'activité.\n\nLE PRINCIPE :\nEn cas de cession (vente) de l'entreprise ou de cessation d'activité (arrêt définitif), une déclaration spéciale doit être souscrite.\n\nLE DÉLAI RIGIDE (30 Jours) :\nLa déclaration doit être déposée dans les 30 JOURS qui suivent la date de la cession ou de la cessation.\n\nCONTENU CRITIQUE :\nCette déclaration doit permettre la liquidation finale de la TVA. Elle inclut la régularisation des déductions sur :\n- Les clients débiteurs.\n- Les stocks (marchandises et produits finis).\n- Les biens d'investissement (règle des 5 ans / 60 mois).",
+        "source": "CGI 2025 & NC 717 - Art 114",
+        "type": "loi",
+        "tags": [
+            "cessation activité",
+            "cession entreprise",
+            "délai 30 jours",
+            "liquidation tva",
+            "régularisation"
+        ]
+    },
+    {
+        "id": "Article 114 - Loi (Sanction Taxation d'Office)",
+        "content": "Article 114.- Sanction pour Défaut de Déclaration (Mesure 2017).\n\nLE RISQUE :\nLe défaut de dépôt de la déclaration de cessation/cession dans le délai de 30 jours déclenche la procédure de TAXATION D'OFFICE (Article 228 du CGI).\n\nALIGNEMENT :\nCette mesure aligne la procédure TVA sur celle de l'IS et de l'IR. L'administration peut alors évaluer arbitrairement le chiffre d'affaires et les régularisations dues.",
+        "source": "CGI 2025 & NC 717 (LF 2017) - Art 114",
+        "type": "loi",
+        "tags": [
+            "sanction",
+            "taxation d'office",
+            "défaut déclaration",
+            "contrôle fiscal",
+            "article 228"
+        ]
+    },
+
+
+    {
+        "id": "Article 115 - Loi (Représentant Fiscal)",
+        "content": "Article 115.- Obligation de Représentation (Non-Résidents).\n\nLE PRINCIPE :\nToute personne n'ayant pas d'établissement au Maroc (non-résidente) qui effectue des opérations imposables doit faire accréditer un REPRÉSENTANT FISCAL domicilié au Maroc.\n\nRESPONSABILITÉ DU REPRÉSENTANT :\nCe représentant s'engage à remplir les formalités déclaratives et à payer la TVA en lieu et place de l'entreprise étrangère.",
+        "source": "CGI 2025 & NC 717 - Art 115",
+        "type": "loi",
+        "tags": [
+            "non résident",
+            "représentant fiscal",
+            "accréditation",
+            "obligation déclarative",
+            "étranger"
+        ]
+    },
+    {
+        "id": "Article 115 - Loi (Défaut de Représentant - Autoliquidation)",
+        "content": "Article 115.- Défaut de Représentant (La charge du Client).\n\nLA RÈGLE DE SÉCURITÉ (Autoliquidation) :\nÀ défaut de désignation d'un représentant fiscal par le fournisseur étranger, la TVA est due par le CLIENT MAROCAIN.\n\nMÉCANISME :\nLe client doit déclarer et payer la TVA pour le compte du fournisseur non-résident. Il opère une retenue et verse la taxe au Trésor (ce qui revient à de l'autoliquidation).\n\nRISQUE :\nSi le client ne le fait pas, il est solidairement responsable du paiement de la taxe et des pénalités.",
+        "source": "CGI 2025 & NC 717 - Art 115",
+        "type": "loi",
+        "tags": [
+            "autoliquidation",
+            "retenue tva",
+            "client payeur",
+            "solidarité",
+            "risque fiscal"
+        ]
+    },
+
+{
+        "id": "Article 115 bis - Loi (Taxation des Services Numériques)",
+        "content": "Article 115 bis.- Obligations des fournisseurs de services numériques non-résidents (Réforme 2024).\n\nCIBLE (Le 'Netflix Tax') :\nLes entreprises non-résidentes (sans établissement au Maroc) qui fournissent des services à distance/dématérialisés à des clients NON ASSUJETTIS (Particuliers, B2C).\n\nL'OBLIGATION :\nSi ces entreprises ne désignent pas de représentant fiscal (Art 115), elles doivent obligatoirement :\n1. S'enregistrer sur la plateforme électronique dédiée de l'administration fiscale.\n2. Obtenir un identifiant fiscal marocain.\n3. Déclarer mensuellement leur chiffre d'affaires réalisé au Maroc.\n4. Verser la TVA correspondante chaque mois (sans droit à déduction).\n\nREGISTRE :\nElles doivent tenir un registre des transactions et le conserver pendant 10 ans.",
+        "source": "CGI 2025 & NC 735 (LF 2024) - Art 115 bis",
+        "type": "loi",
+        "tags": [
+            "services numériques",
+            "non résident",
+            "b2c",
+            "plateforme électronique",
+            "netflix tax",
+            "services à distance"
+        ]
+    },
+
+    {
+        "id": "Article 116 - Loi (Retenue à la Source Assurances)",
+        "content": "Article 116.- Retenue à la source sur les commissions d'assurances.\n\nLE MÉCANISME :\nLa TVA due sur les services rendus par les agents, courtiers et démarcheurs d'assurances n'est pas payée directement par eux.\nElle est RETENUE À LA SOURCE par la compagnie d'assurance sur le montant des commissions, courtages et autres rémunérations qu'elle leur verse.\n\nOBLIGATION DU PAYEUR :\nC'est l'entreprise d'assurance qui est légalement débitrice de la taxe envers le Trésor, et non l'intermédiaire.",
+        "source": "CGI 2025 & NC 717 - Art 116",
+        "type": "loi",
+        "tags": [
+            "retenue à la source",
+            "assurance",
+            "courtier",
+            "commission",
+            "obligation tiers"
+        ]
+    },
+
+    {
+        "id": "Article 117 - Loi (RAS 75% - Personnes Physiques)",
+        "content": "Article 117-IV.- Retenue à la source de 75% (Prestataires Personnes Physiques).\n\nCIBLE :\nRémunérations versées à des PRESTATAIRES DE SERVICES qui sont des PERSONNES PHYSIQUES (Architectes, avocats, notaires, experts, intermédiaires, etc.) ayant présenté une attestation de régularité fiscale.\n\nLE MÉCANISME :\nLe client (État, Collectivités ou Entreprises privées) ne paie pas toute la TVA au prestataire.\n- Il verse 75% du montant de la TVA directement au Trésor (Retenue à la source).\n- Il ne verse que 25% de la TVA au prestataire.\n\nOBLIGATION :\nLe client doit délivrer au prestataire une attestation de retenue à la source.",
+        "source": "CGI 2025 & NC 717 (LF 2024) - Art 117",
+        "type": "loi",
+        "tags": [
+            "retenue à la source",
+            "75%",
+            "personne physique",
+            "honoraires",
+            "prestations services"
+        ]
+    },
+    {
+        "id": "Article 117 - Loi (RAS 100% - Défaut d'Attestation)",
+        "content": "Article 117-V.- Retenue à la source de 100% (Le Filet de Sécurité).\n\nLE PRINCIPE (Pas d'Attestation = Pas de TVA) :\nLes clients (État et Entreprises privées) doivent exiger de leurs fournisseurs (de biens d'équipement, travaux ou services) une ATTESTATION DE RÉGULARITÉ FISCALE datant de moins de 6 mois.\n\nLA RÈGLE :\n- SI le fournisseur présente l'attestation : Aucune retenue (0%). Le client paie toute la TVA au fournisseur.\n- SI le fournisseur NE présente PAS l'attestation : Le client doit retenir 100% du montant de la TVA et la reverser directement au Trésor.\n\nEXCLUSIONS :\nNe sont pas soumis à cette retenue : Les opérations de vente de marchandises, d'électricité et d'eau, les prestations d'assainissement, location de compteurs, télécoms, et ventes par l'ONEE.",
+        "source": "CGI 2025 & NC 717 (LF 2024) - Art 117",
+        "type": "loi",
+        "tags": [
+            "retenue à la source",
+            "100%",
+            "attestation régularité fiscale",
+            "conformité",
+            "travaux",
+            "équipement"
+        ]
+    },
+    {
+        "id": "Article 117 - Loi (RAS - Intérêts et Non-Résidents)",
+        "content": "Article 117 (I, II, III).- Autres cas de Retenue à la Source.\n\n1. INTÉRÊTS BANCAIRES :\nLes établissements de crédit retiennent la TVA à la source sur les intérêts qu'ils versent.\n\n2. TITRISATION :\nLes organismes de titrisation (FPCT) retiennent la TVA sur les produits versés aux porteurs de parts.\n\n3. NON-RÉSIDENTS :\nEn l'absence de représentant fiscal au Maroc, le client marocain doit opérer une retenue à la source de 100% de la TVA due par le prestataire étranger.",
+        "source": "CGI 2025 & NC 717 - Art 117",
+        "type": "loi",
+        "tags": [
+            "intérêts",
+            "banque",
+            "titrisation",
+            "non résident",
+            "fpct"
+        ]
+    },
+
+    {
+        "id": "Article 118 - Loi (Obligations Comptables)",
+        "content": "Article 118.- Règles Comptables (Le Socle de Preuve).\n\nPRINCIPE :\nEn plus des obligations administratives, tout assujetti doit tenir une comptabilité RÉGULIÈRE conformément à la législation en vigueur.\n\nOBJECTIF FISCAL :\nLa comptabilité doit être organisée pour permettre :\n1. De déterminer avec précision le chiffre d'affaires réalisé.\n2. De dégager clairement le montant de la TVA collectée (exigible).\n3. De justifier le montant de la TVA dont la déduction ou le remboursement est réclamé.\n\nIMPLICATION :\nUne comptabilité irrégulière ou absente permet à l'administration de rejeter les déclarations et de procéder à une taxation d'office.",
+        "source": "CGI 2025 & NC 717 - Art 118",
+        "type": "loi",
+        "tags": [
+            "comptabilité",
+            "obligation comptable",
+            "régularité",
+            "preuve",
+            "rejet comptabilité"
+        ]
+    },
+
+    {
+        "id": "Article 119 - Loi (Obligation de Facturation)",
+        "content": "Article 119.- Obligation de Facturation.\n\nLE PRINCIPE :\nTout assujetti à la TVA a l'obligation de délivrer une facture (ou mémoire) à ses clients passibles de la taxe.\n\nFORMALISME STRICT :\nLes factures doivent être :\n1. Pré-numérotées et tirées d'une série continue (ou éditées par un système informatique fiable).\n2. Comporter les mentions commerciales obligatoires prévues à l'article 145-III (Identité, ICE, IF, date, désignation précise, etc.).\n3. Faire apparaître distinctement le montant de la TVA (pour les assujettis).",
+        "source": "CGI 2025 & NC 717 - Art 119",
+        "type": "loi",
+        "tags": [
+            "facturation",
+            "formalisme",
+            "série continue",
+            "mentions obligatoires",
+            "article 145"
+        ]
+    },
+    {
+        "id": "Article 119 - Loi (Facturation Indue & Risque)",
+        "content": "Article 119.- Facturation Indue de la Taxe.\n\nLA RÈGLE DU « EST PRIS QUI CROYAIT PRENDRE » :\nSi une personne NON ASSUJETTIE (ou exonérée) mentionne par erreur (ou fraude) la TVA sur une facture, elle devient AUTOMATIQUEMENT redevable de cette taxe envers le Trésor du seul fait de sa facturation.\n\nPRÉSOMPTION TTC :\nSi un assujetti omet de préciser si le prix est HT ou TTC, l'administration considère par défaut que le montant encaissé est TAXES COMPRISES (TTC).",
+        "source": "CGI 2025 & NC 717 - Art 119",
+        "type": "loi",
+        "tags": [
+            "facturation indue",
+            "tva facturée à tort",
+            "risque fiscal",
+            "présomption ttc",
+            "non assujetti"
+        ]
+    },
+
+    {
+        "id": "Article 120 - Loi (Compétence Douanière)",
+        "content": "Article 120.- Compétence Administrative à l'Importation.\n\nATTRIBUTION EXCLUSIVE :\nL'application, le contrôle et le recouvrement de la TVA à l'importation incombent à l'Administration des Douanes et Impôts Indirects (ADII).\n\nCONSÉQUENCE :\nLes litiges et procédures relatifs à la TVA payée en douane relèvent du contentieux douanier et non du contentieux fiscal classique.",
+        "source": "CGI 2025 & NC 717 - Art 120",
+        "type": "loi",
+        "tags": [
+            "importation",
+            "douane",
+            "adii",
+            "compétence",
+            "frontière"
+        ]
+    },
+
+    
+    {
+        "id": "Article 121 - Loi (Fait Générateur & Assiette Import)",
+        "content": "Article 121.- Fait Générateur et Assiette à l'Importation.\n\nFAIT GÉNÉRATEUR (Le Top Départ) :\nLe fait générateur de la TVA à l'importation est le DÉDOUANEMENT des marchandises (mise à la consommation).\nConcrètement : La taxe est due au moment où les marchandises franchissent la frontière douanière marocaine.\n\nASSIETTE DE CALCUL (La Base Taxable) :\nLa TVA est calculée sur la valeur en douane (valeur de la marchandise + transport + assurance) MAJORÉE des droits de douane et autres taxes annexes (sauf la TVA elle-même).\nFormule : (Valeur Douane + Droits d'Entrée + Taxes parafiscales) x Taux TVA.",
+        "source": "CGI 2025 & NC 717 - Art 121",
+        "type": "loi",
+        "tags": [
+            "importation",
+            "fait générateur",
+            "dédouanement",
+            "assiette tva",
+            "valeur en douane",
+            "calcul tva"
+        ]
+    },
+    {
+        "id": "Article 121 - Loi (Taux à l'Importation)",
+        "content": "Article 121.- Taux applicables à l'Importation.\n\nTAUX NORMAL (20%) :\nC'est le taux par défaut pour la majorité des importations.\n\nTAUX RÉDUIT (10%) :\nS'applique spécifiquement à certains produits sensibles :\n1. Céréales : Maïs et Orge (quelle que soit leur destination, LF 2016).\n2. Huiles alimentaires : Huiles fluides, graines et fruits oléagineux (Attention : L'huile de palme est exclue et taxée à 20% depuis LF 2020).\n3. Alimentation animale : Tourteaux, drêches, pulpes destinés au bétail/basse-cour (Aliments simples).\n4. Pêche : Moteurs destinés aux bateaux de pêche (LF 2020).\n\nTRANSPORT FERROVIAIRE :\nLes opérations de l'ONCF (voyageurs et marchandises) sont soumises au taux normal de 20% (depuis 2016).",
+        "source": "CGI 2025 & NC 717 (LF 2016/2020/2023) - Art 121",
+        "type": "loi",
+        "tags": [
+            "taux tva",
+            "importation",
+            "maïs",
+            "huile alimentaire",
+            "alimentation animale",
+            "oncf"
+        ]
+    },
+
+    
+    {
+        "id": "Article 123 - Loi (Exonérations de Base & Alimentaires)",
+        "content": "Article 123.- Exonérations sans formalités (Produits de première nécessité).\n\nPRINCIPE :\nSont exonérés de la TVA à l'importation les produits de large consommation visés à l'Article 91 (I-A), notamment :\n\n1. ALIMENTATION :\n- Pain, couscous, semoules et farines (sauf maïs et orge qui sont taxés à 10%).\n- Lait (frais, stérilisé, en poudre) et laits spéciaux pour nourrissons.\n- Sucre brut, dattes (conditionnées < 2kg), figues sèches, raisins secs.\n- Sel de cuisine.\n\n2. AUTRES :\n- Bougies et paraffines pour leur fabrication.\n- Certains produits de la pêche (frais, congelés) non transformés.",
+        "source": "CGI 2025 & NC 717 - Art 123",
+        "type": "loi",
+        "tags": [
+            "exonération import",
+            "produits alimentaires",
+            "lait",
+            "sucre",
+            "vie chère"
+        ]
+    },
+    {
+        "id": "Article 123 - Loi (Biens d'Investissement)",
+        "content": "Article 123-22°.- Exonération des Biens d'Investissement à l'Import.\n\nCIBLE :\nLes entreprises assujetties à la TVA (ou exonérées avec droit à déduction).\n\nL'AVANTAGE :\nExonération totale de la TVA à l'importation sur les biens d'équipement, matériels et outillages nécessaires à l'activité.\n\nDURÉE (36 MOIS) :\nCet avantage est valable pendant une durée de 36 mois à compter du début d'activité (ou de la date d'octroi de l'autorisation de construire).\n\nEXCLUSIONS :\nNe bénéficient pas de l'exonération :\n- Les véhicules de tourisme.\n- Le mobilier de bureau.\n- Les pièces de rechange et accessoires importés isolément.",
+        "source": "CGI 2025 & NC 717 - Art 123",
+        "type": "loi",
+        "tags": [
+            "biens d'investissement",
+            "exonération import",
+            "36 mois",
+            "début activité",
+            "capex"
+        ]
+    },
+    {
+        "id": "Article 123 - Loi (Fournitures Scolaires)",
+        "content": "Article 123.- Exonération des Fournitures Scolaires.\n\nLISTE LIMITATIVE :\nSont exonérés à l'importation les articles scolaires destinés à l'enseignement :\n- Ardoises, bâtons de craie, cahiers, trousses, gommes.\n- Stylos, crayons, règles, équerres, compas.\n- Cartables et fournitures spécifiques.\n\nCONDITION :\nL'exonération vise les produits finis mais aussi, dans certains cas, les intrants servant à leur fabrication locale (selon nomenclature douanière).",
+        "source": "CGI 2025 & NC 717 - Art 123",
+        "type": "loi",
+        "tags": [
+            "fournitures scolaires",
+            "enseignement",
+            "exonération",
+            "rentrée scolaire"
+        ]
+    },
+    {
+        "id": "Article 123 - Loi (Diplomatie & Dons)",
+        "content": "Article 123.- Régimes Privilégiés (Diplomatie et Humanitaire).\n\n1. DIPLOMATIE :\nExonération des marchandises importées par les missions diplomatiques, consulaires et les organisations internationales siégeant au Maroc (sous condition de réciprocité).\n\n2. DONS :\nExonération pour :\n- Les biens livrés à titre de don à l'État, aux collectivités, et aux associations reconnues d'utilité publique (œuvrant pour le handicap ou la précarité).\n- Les biens financés ou livrés par l'Union Européenne ou la coopération internationale à titre de don.",
+        "source": "CGI 2025 & NC 717 - Art 123",
+        "type": "loi",
+        "tags": [
+            "diplomatie",
+            "dons",
+            "association utilité publique",
+            "coopération internationale",
+            "humanitaire"
+        ]
+    }
+
+
+]
